@@ -34,3 +34,4 @@ Limite grátis: 3 envios ao YouTube por dia → publicar 3 hoje e 2 amanhã. O u
 - ✅ Aprovado ("Pode sim", 28/11). Enviados (privados até a hora): 01/12 https://www.youtube.com/watch?v=d7xxHfEfo-A ·
   02/12 https://www.youtube.com/watch?v=AifyuwPu_ZA · 03/12 https://www.youtube.com/watch?v=Yv6BbWt_n0A.
   Shorts 4 e 5: lembrete agendado para 29/11 06h30 (Brasília), quando o limite do vidIQ renova (trig_018ZxBjgBKKJPsCsAQLpZGeg).
+- ✅ 29/11: Shorts 4 e 5 enviados: 04/12 https://www.youtube.com/watch?v=gbwVE_PeHZo · 05/12 https://www.youtube.com/watch?v=B6U848Naa7g.
