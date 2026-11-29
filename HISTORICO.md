@@ -192,3 +192,4 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - Pendente: aprovação do usuário → títulos, descrição, tags e agendamento (vidIQ, 20h, um por dia, máx. 3 envios/dia).
 - ★ **28/11: 5 Shorts de GTA aprovados e agendados** (01–05/12, 20h). Shorts 1–3 enviados; 4 e 5 vão em 29/11 de manhã (limite
   de 3 envios/dia do vidIQ). Pendente com o usuário: marcar "conteúdo alterado/sintético = Sim" no Studio em cada um.
+- ✅ **29/11:** Shorts 4 e 5 de GTA enviados (04/12 gbwVE_PeHZo, 05/12 B6U848Naa7g). Os 5 agendados de 01 a 05/12, 20h.
