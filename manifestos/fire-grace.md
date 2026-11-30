@@ -193,3 +193,11 @@ O usuário perguntou se devia abrir um canal só para mini documentários. Decis
 **Regras:** mini documentário com 30–47 s; playlist "MINI DOCUMENTÁRIO"; **1 mini documentário a cada 3–4 louvores**.
 **Reavaliar no fim de dezembro/2026** (4 semanas): separar só se, já curtos, trouxerem bem menos inscritos que os louvores,
 ou se o usuário quiser documentários longos (5–15 min) com frequência.
+
+## ★ Short 2 de "No deserto" fraco (29/11/2026) — o que mudar
+"Quantas vezes você foi provado…" (76ZtgnuO1rY): 115 views em 11 h (o Short 1, refrão final: 398 em 16 h).
+Causas: começou num trecho calmo + título animado de ~3 s (perde o 1º segundo); título não diz que é louvor; 3 Shorts
+seguidos da mesma música. **Short 3 (Metricool 446293085) virou RASCUNHO a pedido do usuário** — não sai.
+**Regras novas:** Short abre no **refrão/frase mais forte já no 1º segundo**, título parado na tela desde o início;
+título = **"NOME DA MÚSICA 🎶"** (+ complemento curto); mesma música no máximo 1 Short por semana, alternando com outras;
+fixar comentário e responder na 1ª hora; testar 7h por uma semana × 20h.
