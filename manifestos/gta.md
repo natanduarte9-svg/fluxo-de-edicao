@@ -172,3 +172,5 @@ em 90 dias (ou 4.000 h de longos). Gameplay própria + narração e edição = c
 - ★ **Limite do usuário (28/11/2026): Shorts de no máximo 40 s.** Adaptar a referência: gancho 3 s com promessa,
   **mini-lista de 3 itens** (~10 s cada, número gigante + impacto), karaokê da narração, cortes de 2–4 s,
   "comenta o número" no fim (~4 s). Ação: cutscene/assalto/fuga/tiroteio com o mesmo gancho e o mesmo fim.
+- ★ **Sticker novo do canal (01/12/2026):** logo do Jogatina Fácil + SUBSCRIBE (`ferramentas/sticker-jogatina/`), no **canto
+  superior direito, desde o início** do Short (embaixo ficava escondido pelos botões do Shorts). Substitui o sticker antigo.
