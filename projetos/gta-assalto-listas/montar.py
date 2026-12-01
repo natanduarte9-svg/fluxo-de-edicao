@@ -19,7 +19,12 @@ from core.audio import sfx as X
 G = "/home/user/gta2"; SR = 48000
 SPEC = json.load(open(sys.argv[1]))[sys.argv[2]]; N = sys.argv[2]
 WD = f"{G}/w{N}"; os.makedirs(f"{WD}/src", exist_ok=True); os.makedirs(f"{WD}/tmp", exist_ok=True)
-if not os.path.exists(f"{WD}/sticker"): os.symlink("/home/user/gta-cortes/sticker", f"{WD}/sticker")
+# sticker do canal (01/12/2026): recorta do verde uma vez e liga na pasta de trabalho (Painel põe no canto superior direito)
+STJ = f"{G}/sticker_jf"
+if not os.path.isdir(STJ):
+    subprocess.run(["/root/lemo-opuscar/.venv/bin/python", "/home/user/fluxo-de-edicao/ferramentas/sticker-fire-grace/recortar_verde.py",
+                    "/home/user/fluxo-de-edicao/ferramentas/sticker-jogatina/sticker-jogatina-verde.mp4", STJ], check=True)
+if not os.path.exists(f"{WD}/sticker_jf"): os.symlink(STJ, f"{WD}/sticker_jf")
 
 # 1) montagem 16:9 (re-codifica cada trecho no tempo exato e cola)
 parts = []
@@ -80,7 +85,8 @@ while i < len(words):
     nxt = words[i][1] if i < len(words) else 99
     caps.append([round(g[0][1] - 0.05, 2), round(min(g[-1][2] + 0.35, nxt - 0.03), 2), [["", " ".join(x[0] for x in g)]]]); j += 1
 json.dump({N: caps}, open(f"{WD}/falas.json", "w"), ensure_ascii=False)
-cfg = {k: SPEC[k] for k in ("titulo", "titulo_ate", "camera", "etiquetas", "sticker") if k in SPEC}
+cfg = {k: SPEC[k] for k in ("titulo", "titulo_ate", "camera", "etiquetas") if k in SPEC}
+cfg["sticker"] = SPEC.get("sticker_ini", 0.0)
 cfg["numeros"] = SPEC.get("numeros", [])
 json.dump({N: cfg}, open(f"{WD}/painel_cfg.json", "w"), ensure_ascii=False)
 

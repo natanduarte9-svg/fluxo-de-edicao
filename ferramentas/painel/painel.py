@@ -76,7 +76,14 @@ TIT = titulo(*CFG["titulo"]); CAM = camera(*CFG["camera"])
 ETQ = [(a, b, etiqueta(*x)) for a, b, x in CFG["etiquetas"]]
 FALAS = json.load(open("falas.json")).get(NFAL, [])
 CAPS = [(a, b, Image.open(f"tmp/cap_{NFAL}_{j}.png").convert("RGBA")) for j, (a, b, _) in enumerate(FALAS)]
-STK = sorted(glob.glob("sticker/s*.png")); T_STK = CFG.get("sticker", 1.0)
+# sticker do canal (01/12/2026: logo do Jogatina Fácil + SUBSCRIBE, recortado do verde do CapCut) no canto SUPERIOR DIREITO,
+# logo no começo — embaixo ficava escondido pelos botões do Shorts. Pasta/posição/escala configuráveis em painel_cfg.json.
+ST_DIR = CFG.get("sticker_dir", "sticker_jf" if glob.glob("sticker_jf/s*.png") else "sticker")
+ST_ESC = CFG.get("sticker_esc", 0.8 if ST_DIR == "sticker_jf" else 1.0)
+STK = [Image.open(f).convert("RGBA") for f in sorted(glob.glob(f"{ST_DIR}/s*.png"))]
+if ST_ESC != 1.0: STK = [im.resize((round(im.width * ST_ESC), round(im.height * ST_ESC)), Image.LANCZOS) for im in STK]
+T_STK = CFG.get("sticker", 0.0)
+ST_XY = tuple(CFG.get("sticker_xy", (W - (STK[0].width if STK else 0) - 24, 92) if ST_DIR == "sticker_jf" else (160, FY + FH + 150)))
 # (listas) número gigante "#3" que salta no meio da janela do jogo (técnica do canal Desbugando)
 def numero(n):
     lay = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(lay); f = F(300, "Black"); txt = f"#{n}"
@@ -123,7 +130,7 @@ while True:
     for a, b, lay in CAPS:
         if a <= t < b: img.alpha_composite(lay, (0, FY + FH + 40 - 20))
     j = int((t - T_STK) * FPS)
-    if 0 <= j < len(STK): img.alpha_composite(Image.open(STK[j]).convert("RGBA"), (160, FY + FH + 150))
+    if 0 <= j < len(STK): img.alpha_composite(STK[j], ST_XY)
     enc.stdin.write(img.convert("RGB").tobytes()); i += 1
 enc.stdin.close(); enc.wait(); proc.wait()
 if AUDIO:   # narração já mixada com o jogo
