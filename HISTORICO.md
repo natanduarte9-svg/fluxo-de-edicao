@@ -196,4 +196,5 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 
 ## 01–02/12/2026: Short teste do usuário (CapCut + nosso acabamento) deu certo
 - 30 s do vídeo dele + título animado + sticker 2× + encerramento → **403 views e 10 inscritos em 1 dia** (recorde do canal). Vira o modelo dos Shorts de música (manifesto FIRE & GRACE).
+- **02/12:** analisado o Short do usuário (fURb_on1770): título limpo + 10 hashtags amplas + tags PT/EN + descrição do canal = 13% de engajamento. Virou o modelo de SEO do FIRE & GRACE (manifesto + guia seção 18). Miniatura vertical do Short feita.
 

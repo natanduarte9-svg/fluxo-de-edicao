@@ -393,6 +393,10 @@ Receita do clipe "No deserto, Ele venceu" (`projetos/clipe-no-deserto/`), usar e
 8. -14 LUFS; arquivo acima de 400 MB → cópia CRF 20 para enviar.
 
 ## 18. Tags e hashtags no máximo (pedido do usuário, 27/11/2026)
+> ⚠️ **ATUALIZADO em 02/12/2026 para o FIRE & GRACE:** o jeito do usuário rendeu mais (13% de engajamento × ~5%). Usar o modelo do
+> manifesto FIRE & GRACE ("SEO do usuário que funcionou"): título só com o nome da música, **10 hashtags amplas no início da
+> descrição**, tags **amplas em PT + EN**, descrição com a identidade do canal + "comente o que Deus falou com você".
+> O limite de 500 caracteres de tags continua valendo; o que muda é o TIPO de tag (tema amplo, não o nome da música).
 - **Tags:** até **500 caracteres** (tag com espaço conta +2 pelas aspas). Encher até ~495 com `projetos/clipe-no-deserto/tags.py`
   (função `caber`): nome da música nas 2 ordens, canal, gênero, frases marcantes da letra, tema bíblico, ano.
 - **Hashtags:** **exatamente 15** na descrição (16+ = o YouTube ignora todas). As 3 primeiras aparecem acima do título.
