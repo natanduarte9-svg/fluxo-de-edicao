@@ -212,3 +212,19 @@ Comparação: "Ele venceu no deserto" (imagem parada animada) 5 inscritos; "Quan
 **Lição:** movimento real (IA de vídeo) + rosto de perto + legenda grande palavra a palavra + título animado vencem a
 imagem parada. **Este vira o modelo dos Shorts de música.** Projeto: `projetos/short-deserto-capcut/` (`montar.sh`,
 `titulo_frames.py`). Próximo ajuste a testar: encerramento mais curto (3 s) para subir a retenção.
+
+## ★★ SEO do usuário que funcionou (Short fURb_on1770, 01/12/2026) — USAR COMO MODELO
+416 views, 53 curtidas, **13% de engajamento** (os meus ~5%). O que ele fez (copiar sempre):
+- **Título:** só o nome da música, limpo: `NO DESERTO ELE VENCEU` (sem frase extra; emoji opcional).
+- **Hashtags (10, no INÍCIO da descrição, amplas/emocionais):**
+  `#fé #DeusNoControle #ConfieEmDeus #EsperançaEmDeus #JesusCristo #MensagemGospel #LouvorEAdoração #PalavraDeDeus #VidaComDeus #Evangelho`
+- **Descrição:** identidade do canal ("Fire & Grace é um canal de worship jovem… modern gospel worship, canções cristãs
+  inspiradas no Espírito Santo, louvores para oração, adoração profunda…") + CTA emocional: inscreva-se / like /
+  "comente o que Deus falou com você através desse louvor" + bênção final.
+- **Tags amplas em PT + EN** (não variações do nome da música): gospel, louvor, adoração, música gospel, worship,
+  christian worship, presença de Deus, God presence, Jesus, Jesus Christ, faith, fé, esperança, esperança em Deus,
+  louvor e adoração, música cristã, christian music, gospel worship, oração, prayer, paz, peace, confiar em Deus,
+  trust in God, Jesus love, amor de Jesus, worship music, God is with you, Deus está comigo, espiritualidade, salvação, salvation.
+**Por quê:** ninguém pesquisa o nome de uma música nova; pesquisam fé/confiar em Deus/louvor → temas amplos + inglês.
+Miniatura de Short (vertical 1080×1920): close do rosto + "No deserto, / ELE VENCEU" grande + selo LOUVOR (CTR de Short
+quase não conta: o feed não usa miniatura; ajuda na página do canal e na busca).
