@@ -201,3 +201,14 @@ seguidos da mesma música. **Short 3 (Metricool 446293085) virou RASCUNHO a pedi
 **Regras novas:** Short abre no **refrão/frase mais forte já no 1º segundo**, título parado na tela desde o início;
 título = **"NOME DA MÚSICA 🎶"** (+ complemento curto); mesma música no máximo 1 Short por semana, alternando com outras;
 fixar comentário e responder na 1ª hora; testar 7h por uma semana × 20h.
+
+## ★★ TESTE QUE DEU CERTO (01/12/2026) — Short "NO DESERTO ELE VENCEU" (CapCut do usuário + nosso acabamento)
+Vídeo do usuário no CapCut (cenas de IA **com movimento real**: Jesus andando no deserto, closes, tentador, braços abertos;
+cantor no palco) com a legenda amarela dele → nós: **cortado em 30 s**, **título animado na abertura (0–5 s)**, sticker do
+canal 2× (5,3 s e 20,5 s, topo esquerdo), **encerramento oficial** com a música por baixo (36 s, 4K). Publicado à mão.
+**Resultado em 1 dia: 403 views e 10 inscritos** (o melhor dia de inscritos de um Short no canal; "A meia-noite" levou
+4 semanas para 18). Duração média 0:15 de 0:36 (~42%).
+Comparação: "Ele venceu no deserto" (imagem parada animada) 5 inscritos; "Quantas vezes…" (trecho calmo) 2.
+**Lição:** movimento real (IA de vídeo) + rosto de perto + legenda grande palavra a palavra + título animado vencem a
+imagem parada. **Este vira o modelo dos Shorts de música.** Projeto: `projetos/short-deserto-capcut/` (`montar.sh`,
+`titulo_frames.py`). Próximo ajuste a testar: encerramento mais curto (3 s) para subir a retenção.
