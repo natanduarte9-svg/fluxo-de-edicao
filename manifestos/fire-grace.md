@@ -228,3 +228,7 @@ imagem parada. **Este vira o modelo dos Shorts de música.** Projeto: `projetos/
 **Por quê:** ninguém pesquisa o nome de uma música nova; pesquisam fé/confiar em Deus/louvor → temas amplos + inglês.
 Miniatura de Short (vertical 1080×1920): close do rosto + "No deserto, / ELE VENCEU" grande + selo LOUVOR (CTR de Short
 quase não conta: o feed não usa miniatura; ajuda na página do canal e na busca).
+- ★ **Encerramento COM música (pedido em 03/12/2026):** a música continua na tela de encerramento, **um pouco mais baixa**
+  (−4,4 dB, descida suave de 0,6 s) e some no fim. ⚠️ O áudio do vídeo do CapCut termina junto com o corte → usar a
+  **música original** do Suno alinhada sozinha (`projetos/short-deserto-capcut/alinhar.py`; ex.: começa em 82,528 s):
+  `MUSICA=<musica.mp3> ./montar.sh <video> <saida>`.
