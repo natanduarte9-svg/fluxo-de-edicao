@@ -206,7 +206,7 @@ fixar comentário e responder na 1ª hora; testar 7h por uma semana × 20h.
 Vídeo do usuário no CapCut (cenas de IA **com movimento real**: Jesus andando no deserto, closes, tentador, braços abertos;
 cantor no palco) com a legenda amarela dele → nós: **cortado em 30 s**, **título animado na abertura (0–5 s)**, sticker do
 canal 2× (5,3 s e 20,5 s, topo esquerdo), **encerramento oficial** com a música por baixo (36 s, 4K). Publicado à mão.
-**Resultado em 1 dia: 403 views e 10 inscritos** (o melhor dia de inscritos de um Short no canal; "A meia-noite" levou
+**Resultado em 1 dia: 403 views e 10 inscritos; em 36 h: 644 views, +25 inscritos (todos do feed dos Shorts), retenção média 0:18 de 0:36 (52,1%), "34% mais visualizações que os outros e mais Gostei" (YouTube)** (o melhor dia de inscritos de um Short no canal; "A meia-noite" levou
 4 semanas para 18). Duração média 0:15 de 0:36 (~42%).
 Comparação: "Ele venceu no deserto" (imagem parada animada) 5 inscritos; "Quantas vezes…" (trecho calmo) 2.
 **Lição:** movimento real (IA de vídeo) + rosto de perto + legenda grande palavra a palavra + título animado vencem a
