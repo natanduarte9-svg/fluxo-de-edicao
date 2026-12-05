@@ -201,3 +201,34 @@ seguidos da mesma música. **Short 3 (Metricool 446293085) virou RASCUNHO a pedi
 **Regras novas:** Short abre no **refrão/frase mais forte já no 1º segundo**, título parado na tela desde o início;
 título = **"NOME DA MÚSICA 🎶"** (+ complemento curto); mesma música no máximo 1 Short por semana, alternando com outras;
 fixar comentário e responder na 1ª hora; testar 7h por uma semana × 20h.
+
+## ★★ TESTE QUE DEU CERTO (01/12/2026) — Short "NO DESERTO ELE VENCEU" (CapCut do usuário + nosso acabamento)
+Vídeo do usuário no CapCut (cenas de IA **com movimento real**: Jesus andando no deserto, closes, tentador, braços abertos;
+cantor no palco) com a legenda amarela dele → nós: **cortado em 30 s**, **título animado na abertura (0–5 s)**, sticker do
+canal 2× (5,3 s e 20,5 s, topo esquerdo), **encerramento oficial** com a música por baixo (36 s, 4K). Publicado à mão.
+**Resultado em 1 dia: 403 views e 10 inscritos; em 36 h: 644 views, +25 inscritos (todos do feed dos Shorts), retenção média 0:18 de 0:36 (52,1%), "34% mais visualizações que os outros e mais Gostei" (YouTube)** (o melhor dia de inscritos de um Short no canal; "A meia-noite" levou
+4 semanas para 18). Duração média 0:15 de 0:36 (~42%).
+Comparação: "Ele venceu no deserto" (imagem parada animada) 5 inscritos; "Quantas vezes…" (trecho calmo) 2.
+**Lição:** movimento real (IA de vídeo) + rosto de perto + legenda grande palavra a palavra + título animado vencem a
+imagem parada. **Este vira o modelo dos Shorts de música.** Projeto: `projetos/short-deserto-capcut/` (`montar.sh`,
+`titulo_frames.py`). Próximo ajuste a testar: encerramento mais curto (3 s) para subir a retenção.
+
+## ★★ SEO do usuário que funcionou (Short fURb_on1770, 01/12/2026) — USAR COMO MODELO
+416 views, 53 curtidas, **13% de engajamento** (os meus ~5%). O que ele fez (copiar sempre):
+- **Título:** só o nome da música, limpo: `NO DESERTO ELE VENCEU` (sem frase extra; emoji opcional).
+- **Hashtags (10, no INÍCIO da descrição, amplas/emocionais):**
+  `#fé #DeusNoControle #ConfieEmDeus #EsperançaEmDeus #JesusCristo #MensagemGospel #LouvorEAdoração #PalavraDeDeus #VidaComDeus #Evangelho`
+- **Descrição:** identidade do canal ("Fire & Grace é um canal de worship jovem… modern gospel worship, canções cristãs
+  inspiradas no Espírito Santo, louvores para oração, adoração profunda…") + CTA emocional: inscreva-se / like /
+  "comente o que Deus falou com você através desse louvor" + bênção final.
+- **Tags amplas em PT + EN** (não variações do nome da música): gospel, louvor, adoração, música gospel, worship,
+  christian worship, presença de Deus, God presence, Jesus, Jesus Christ, faith, fé, esperança, esperança em Deus,
+  louvor e adoração, música cristã, christian music, gospel worship, oração, prayer, paz, peace, confiar em Deus,
+  trust in God, Jesus love, amor de Jesus, worship music, God is with you, Deus está comigo, espiritualidade, salvação, salvation.
+**Por quê:** ninguém pesquisa o nome de uma música nova; pesquisam fé/confiar em Deus/louvor → temas amplos + inglês.
+Miniatura de Short (vertical 1080×1920): close do rosto + "No deserto, / ELE VENCEU" grande + selo LOUVOR (CTR de Short
+quase não conta: o feed não usa miniatura; ajuda na página do canal e na busca).
+- ★ **Encerramento COM música (pedido em 03/12/2026):** a música continua na tela de encerramento, **um pouco mais baixa**
+  (−4,4 dB, descida suave de 0,6 s) e some no fim. ⚠️ O áudio do vídeo do CapCut termina junto com o corte → usar a
+  **música original** do Suno alinhada sozinha (`projetos/short-deserto-capcut/alinhar.py`; ex.: começa em 82,528 s):
+  `MUSICA=<musica.mp3> ./montar.sh <video> <saida>`.

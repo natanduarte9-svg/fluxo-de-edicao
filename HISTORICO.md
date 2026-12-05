@@ -193,3 +193,9 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - ★ **28/11: 5 Shorts de GTA aprovados e agendados** (01–05/12, 20h). Shorts 1–3 enviados; 4 e 5 vão em 29/11 de manhã (limite
   de 3 envios/dia do vidIQ). Pendente com o usuário: marcar "conteúdo alterado/sintético = Sim" no Studio em cada um.
 - ✅ **29/11:** Shorts 4 e 5 de GTA enviados (04/12 gbwVE_PeHZo, 05/12 B6U848Naa7g). Os 5 agendados de 01 a 05/12, 20h.
+
+## 01–02/12/2026: Short teste do usuário (CapCut + nosso acabamento) deu certo
+- 30 s do vídeo dele + título animado + sticker 2× + encerramento → **403 views e 10 inscritos em 1 dia** (recorde do canal). Vira o modelo dos Shorts de música (manifesto FIRE & GRACE).
+- **02/12:** analisado o Short do usuário (fURb_on1770): título limpo + 10 hashtags amplas + tags PT/EN + descrição do canal = 13% de engajamento. Virou o modelo de SEO do FIRE & GRACE (manifesto + guia seção 18). Miniatura vertical do Short feita.
+- **03/12:** Short teste (fURb_on1770) em 36 h: **644 views, +25 inscritos**, retenção 52,1% (0:18/0:36); YouTube: "34% mais visualizações que os outros". Inscritos vieram 100% do feed dos Shorts.
+
