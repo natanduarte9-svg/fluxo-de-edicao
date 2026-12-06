@@ -174,3 +174,10 @@ em 90 dias (ou 4.000 h de longos). Gameplay própria + narração e edição = c
   "comenta o número" no fim (~4 s). Ação: cutscene/assalto/fuga/tiroteio com o mesmo gancho e o mesmo fim.
 - ★ **Sticker novo do canal (01/12/2026):** logo do Jogatina Fácil + SUBSCRIBE (`ferramentas/sticker-jogatina/`), no **canto
   superior direito, desde o início** do Short (embaixo ficava escondido pelos botões do Shorts). Substitui o sticker antigo.
+- ★ **Decisão do usuário (06/12/2026): narração do Will (ElevenLabs) nos Shorts de GTA.** Ele sabe que o plano grátis do
+  ElevenLabs não tem uso comercial; o objetivo agora é **atrair espectadores** (a narração do Suno não rendeu). Rever quando
+  o canal estiver perto de monetizar (aí: plano pago do ElevenLabs ou outra voz com licença).
+- ★ **Voz atual dos Shorts de GTA (06/12/2026): NIKOLAS** (ElevenLabs, voice_id `qFUlzR6oDn8rdvk5O5jr`, eleven_multilingual_v2,
+  1 take): narrador brasileiro enérgico. O Will ficou "tranquilo demais" para ação. Download do áudio liberado em
+  `.claude/settings.json` (curl só para elevenlabsusercontent.com); os tempos das palavras vêm na própria resposta do ElevenLabs.
+- ★ Narração ElevenLabs: **gerar cada frase separada e colocar inteira** (nunca recortar uma gravação longa em pedaços — fica com cortes e sem naturalidade). Modelo eleven_v3 com tag `[excited]`. (06/12/2026)
