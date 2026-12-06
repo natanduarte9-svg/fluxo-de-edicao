@@ -44,13 +44,21 @@ def load(p, ss=None, t=None):
     cmd = ["ffmpeg", "-v", "error"] + (["-ss", str(ss), "-t", str(t)] if ss is not None else []) + ["-i", p, "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"]
     return np.frombuffer(subprocess.check_output(cmd), np.float32).reshape(-1, 2).copy()
 game = load(f"{WD}/src/gameplay.mov"); L = len(game)
-voz_src = load(f"{G}/narr/{SPEC['narr']}.mp3"); W = json.load(open(f"{G}/narr/{SPEC['narr']}_words.json"))
 voz = np.zeros((L, 2), np.float32); mask = np.zeros(L, np.float32); words = []
-for i0, i1, t in SPEC["frases"]:
-    a, b = W[i0][1], W[i1][2]; pa, pb = max(0, int((a - 0.08) * SR)), int((b + 0.15) * SR); pt = int(t * SR)   # max(0): a narração do ElevenLabs começa em 0 s
-    seg = voz_src[pa:pb][:max(0, L - pt)]; voz[pt:pt + len(seg)] += seg
-    mask[max(0, pt - int(0.15 * SR)):pt + len(seg) + int(0.25 * SR)] = 1
-    for w in W[i0:i1 + 1]: words.append((w[0], t + 0.08 + w[1] - a, t + 0.08 + w[2] - a, (i0, i1)))
+if "falas" in SPEC:   # 06/12/2026: cada frase é um arquivo inteiro do ElevenLabs (narr2/<n>_<k>.mp3) — nada de recortar no meio da fala
+    for k, t in enumerate(SPEC["falas"]):
+        seg = load(f"{G}/narr2/{N}_{k}.mp3"); W = json.load(open(f"{G}/narr2/{N}_{k}.json")); pt = int(t * SR)
+        f, g = int(0.01 * SR), int(0.15 * SR); seg[:f] *= np.linspace(0, 1, f)[:, None]; seg[-g:] *= (np.linspace(1, 0, g) ** 1.6)[:, None]   # o v3 às vezes termina o arquivo no fim da vogal: 150 ms de queda suave evitam o "corte"
+        seg = seg[:max(0, L - pt)]; voz[pt:pt + len(seg)] += seg
+        mask[max(0, pt - int(0.15 * SR)):pt + len(seg) + int(0.25 * SR)] = 1
+        for w in W: words.append((w[0], t + w[1], t + w[2], k))
+else:
+    voz_src = load(f"{G}/narr/{SPEC['narr']}.mp3"); W = json.load(open(f"{G}/narr/{SPEC['narr']}_words.json"))
+    for i0, i1, t in SPEC["frases"]:
+        a, b = W[i0][1], W[i1][2]; pa, pb = max(0, int((a - 0.08) * SR)), int((b + 0.15) * SR); pt = int(t * SR)   # max(0): a narração do ElevenLabs começa em 0 s
+        seg = voz_src[pa:pb][:max(0, L - pt)]; voz[pt:pt + len(seg)] += seg
+        mask[max(0, pt - int(0.15 * SR)):pt + len(seg) + int(0.25 * SR)] = 1
+        for w in W[i0:i1 + 1]: words.append((w[0], t + 0.08 + w[1] - a, t + 0.08 + w[2] - a, (i0, i1)))
 k = int(0.25 * SR); sm = np.convolve(np.convolve(mask, np.ones(k) / k, "same"), np.ones(k) / k, "same")
 def rms(x): return np.sqrt((x ** 2).mean() + 1e-12)
 voz = voz / max(rms(voz[mask > 0.5]), 1e-6) * 0.12
