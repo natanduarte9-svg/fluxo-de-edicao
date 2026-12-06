@@ -47,7 +47,7 @@ game = load(f"{WD}/src/gameplay.mov"); L = len(game)
 voz_src = load(f"{G}/narr/{SPEC['narr']}.mp3"); W = json.load(open(f"{G}/narr/{SPEC['narr']}_words.json"))
 voz = np.zeros((L, 2), np.float32); mask = np.zeros(L, np.float32); words = []
 for i0, i1, t in SPEC["frases"]:
-    a, b = W[i0][1], W[i1][2]; pa, pb = int((a - 0.08) * SR), int((b + 0.15) * SR); pt = int(t * SR)
+    a, b = W[i0][1], W[i1][2]; pa, pb = max(0, int((a - 0.08) * SR)), int((b + 0.15) * SR); pt = int(t * SR)   # max(0): a narração do ElevenLabs começa em 0 s
     seg = voz_src[pa:pb][:max(0, L - pt)]; voz[pt:pt + len(seg)] += seg
     mask[max(0, pt - int(0.15 * SR)):pt + len(seg) + int(0.25 * SR)] = 1
     for w in W[i0:i1 + 1]: words.append((w[0], t + 0.08 + w[1] - a, t + 0.08 + w[2] - a, (i0, i1)))
