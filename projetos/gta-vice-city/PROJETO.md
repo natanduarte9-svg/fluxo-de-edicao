@@ -1,5 +1,5 @@
 # 5 Shorts da live "Gameplay de gta6 parte 12" (1h31) — Jogatina Fácil (06/12/2026)
-Fonte: Drive → /home/user/gta3/src.mp4. Narração: **Will Brian (ElevenLabs, voice 6TTixGON25Rq6y6JrW7V, eleven_multilingual_v2)**,
+Fonte: Drive → /home/user/gta3/src.mp4. Narração: **Nikolas (ElevenLabs, voice qFUlzR6oDn8rdvk5O5jr, eleven_multilingual_v2)** — o usuário achou o Will calmo demais; escolheu o Nikolas num teste de 3 vozes (Nikolas, Andre Luiz, Johnny),
 a pedido do usuário (1.000 créditos grátis; ⚠️ ElevenLabs grátis não tem licença comercial — guia seção 15).
 Montagem: `G=/home/user/gta3 python projetos/gta-assalto-listas/montar.py projetos/gta-vice-city/spec.json <n>`
 (narr/w<n>.mp3 + narr/w<n>_words.json com os tempos que o próprio ElevenLabs devolve). Sticker novo no canto superior direito.
