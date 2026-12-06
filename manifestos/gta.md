@@ -180,3 +180,4 @@ em 90 dias (ou 4.000 h de longos). Gameplay própria + narração e edição = c
 - ★ **Voz atual dos Shorts de GTA (06/12/2026): NIKOLAS** (ElevenLabs, voice_id `qFUlzR6oDn8rdvk5O5jr`, eleven_multilingual_v2,
   1 take): narrador brasileiro enérgico. O Will ficou "tranquilo demais" para ação. Download do áudio liberado em
   `.claude/settings.json` (curl só para elevenlabsusercontent.com); os tempos das palavras vêm na própria resposta do ElevenLabs.
+- ★ Narração ElevenLabs: **gerar cada frase separada e colocar inteira** (nunca recortar uma gravação longa em pedaços — fica com cortes e sem naturalidade). Modelo eleven_v3 com tag `[excited]`. (06/12/2026)

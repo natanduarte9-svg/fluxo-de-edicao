@@ -19,4 +19,4 @@ Montagem: `G=/home/user/gta3 python projetos/gta-assalto-listas/montar.py projet
 | 09/12 | ENCURRALADO NO MOTEL! 💥 O Jason não desiste GTA 6 #shorts | 4f7fd04b-735b-4761-8f2f-7455d3f677a6 | 7ca6310e |
 | 10/12 | CHEGAMOS EM VICE CITY! 🌴 Olha essa vista no GTA 6 #GTA6 #shorts | 0cc36778-f344-4d8f-84e7-2680ded6522c | ec24d7df |
 | 11/12 | A BOATE DE VICE CITY! 🪩 Primeira noite no GTA 6 #GTA6 #shorts | 45ea75d6-dd8e-4fe1-8ec7-9bce5699ba9d | 9d417e58 |
-Narrações: ElevenLabs Will, 973 créditos (download liberado em .claude/settings.json só para elevenlabsusercontent.com).
+Narrações: frase por frase no eleven_v3 (Nikolas), 1.154 créditos em 06/12 — antes: ElevenLabs Will, 973 créditos (download liberado em .claude/settings.json só para elevenlabsusercontent.com).

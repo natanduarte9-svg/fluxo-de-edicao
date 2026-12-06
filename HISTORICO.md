@@ -199,3 +199,9 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - **02/12:** analisado o Short do usuário (fURb_on1770): título limpo + 10 hashtags amplas + tags PT/EN + descrição do canal = 13% de engajamento. Virou o modelo de SEO do FIRE & GRACE (manifesto + guia seção 18). Miniatura vertical do Short feita.
 - **03/12:** Short teste (fURb_on1770) em 36 h: **644 views, +25 inscritos**, retenção 52,1% (0:18/0:36); YouTube: "34% mais visualizações que os outros". Inscritos vieram 100% do feed dos Shorts.
 
+
+### 06/12/2026 — Vice City: narração refeita
+- Usuário: narração "não natural, com cortes no meio da fala". Causa: uma gravação única era recortada em 4 pedaços pelos tempos das palavras (o ElevenLabs marca o fim da palavra = início da próxima, então o corte caía dentro da fala).
+- Solução: **cada frase gerada como arquivo próprio** (ElevenLabs **eleven_v3**, Nikolas, tag `[excited]`), colocada inteira no vídeo (`"falas"` no spec; `montar.py` lê `narr2/<n>_<k>.mp3`). Queda suave de 150 ms no fim (o v3 às vezes termina o arquivo colado na vogal).
+- Gasto: 1.154 créditos grátis do ElevenLabs (20 frases). Sobram 493 até 19/12.
+- Pendente: aprovação do usuário → reenviar ao vidIQ e trocar a mídia dos 5 rascunhos (07–11/12, 20h).
