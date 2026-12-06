@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, "/root/lemo-opuscar")
 from core.audio import sfx as X
 
-G = "/home/user/gta2"; SR = 48000
+G = os.environ.get("G", "/home/user/gta2"); SR = 48000
 SPEC = json.load(open(sys.argv[1]))[sys.argv[2]]; N = sys.argv[2]
 WD = f"{G}/w{N}"; os.makedirs(f"{WD}/src", exist_ok=True); os.makedirs(f"{WD}/tmp", exist_ok=True)
 # sticker do canal (01/12/2026): recorta do verde uma vez e liga na pasta de trabalho (Painel põe no canto superior direito)
