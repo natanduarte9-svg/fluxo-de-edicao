@@ -205,3 +205,4 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - Solução: **cada frase gerada como arquivo próprio** (ElevenLabs **eleven_v3**, Nikolas, tag `[excited]`), colocada inteira no vídeo (`"falas"` no spec; `montar.py` lê `narr2/<n>_<k>.mp3`). Queda suave de 150 ms no fim (o v3 às vezes termina o arquivo colado na vogal).
 - Gasto: 1.154 créditos grátis do ElevenLabs (20 frases). Sobram 493 até 19/12.
 - Pendente: aprovação do usuário → reenviar ao vidIQ e trocar a mídia dos 5 rascunhos (07–11/12, 20h).
+- Aprovado pelo usuário. Vídeos novos enviados ao vidIQ e trocados nos rascunhos. Agendados (privados até a hora): Short 1 07/12 20h (RTI-cNi3xfY), Short 2 08/12 20h (j7BF3_T2AGQ), Short 3 09/12 20h (KUcI9B8U1-c). Shorts 4 e 5 (10 e 11/12) ficam para 07/12 de manhã (limite de 3 envios/dia do vidIQ) — lembrete automático marcado.
