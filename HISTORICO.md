@@ -213,3 +213,4 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - Short (39 s): vídeo CapCut do usuário + `short-deserto-capcut/montar.sh` (agora com `CUT=` e `CURSIVA=`/`FORTE=` no título); música original continua no encerramento, mais baixa.
 - Miniaturas (`miniaturas.py`): cursiva branca + HOMEM amarelo + selo LOUVOR, longo e Short.
 - Pendente: aprovação do usuário e publicação (longo antes, Short com "Vídeo relacionado" = longo).
+- Ajuste pedido: **título fixo no canto superior** depois da animação, no longo e no Short. Longo: canto superior esquerdo (x 0,14, y 0,085) com sombra atrás. Short: `FIXAR=x,y,escala` no `titulo_frames.py` + `TIT_FIM=repeat` no `montar.sh` (fica até o encerramento); sticker desceu para baixo do título (`SX=563 SY=420`).
