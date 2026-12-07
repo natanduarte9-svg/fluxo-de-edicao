@@ -206,3 +206,10 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - Gasto: 1.154 créditos grátis do ElevenLabs (20 frases). Sobram 493 até 19/12.
 - Pendente: aprovação do usuário → reenviar ao vidIQ e trocar a mídia dos 5 rascunhos (07–11/12, 20h).
 - Aprovado pelo usuário. Vídeos novos enviados ao vidIQ e trocados nos rascunhos. Agendados (privados até a hora): Short 1 07/12 20h (RTI-cNi3xfY), Short 2 08/12 20h (j7BF3_T2AGQ), Short 3 09/12 20h (KUcI9B8U1-c). Shorts 4 e 5 (10 e 11/12) ficam para 07/12 de manhã (limite de 3 envios/dia do vidIQ) — lembrete automático marcado.
+
+### 07/12/2026 — FIRE & GRACE: "O Quarto Homem" (longo + Short + miniaturas)
+- Longo 16:9 (4:59): receita 17.1 (`projetos/clipe-quarto-homem/`). Título "O quarto / HOMEM" animado que sobe e fica fixo no alto com sombra atrás (o fogo amarelo apagava o título); brilho bem baixo (a arte já é clara); brasas subindo; karaokê com a letra oficial; sticker 3×. -14 LUFS. Cópia CRF 20 (256 MB) para enviar.
+- Tempos das palavras **grátis**: faster-whisper "medium" local + `alinhar_letra.py` (letra oficial casada com a transcrição, 434/434). Para isso o usuário aprovou liberar o Hugging Face no ambiente (huggingface.co, us.aws.cdn.hf.co, cas-server.xethub.hf.co e outros). Não gasta mais o ElevenLabs Scribe.
+- Short (39 s): vídeo CapCut do usuário + `short-deserto-capcut/montar.sh` (agora com `CUT=` e `CURSIVA=`/`FORTE=` no título); música original continua no encerramento, mais baixa.
+- Miniaturas (`miniaturas.py`): cursiva branca + HOMEM amarelo + selo LOUVOR, longo e Short.
+- Pendente: aprovação do usuário e publicação (longo antes, Short com "Vídeo relacionado" = longo).
