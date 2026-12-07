@@ -7,13 +7,13 @@ SRC=${1:-/home/user/recebidos/d0112/video.mp4}; OUT=${2:-/home/user/recebidos/d0
 REPO=/home/user/fluxo-de-edicao; ST=/home/user/clipe-deserto/sticker_fg     # sticker com o nome FIRE & GRACE inteiro
 ENC=$REPO/manifestos/assets/encerramento-pt-9x16.mp4                        # 5,97 s, sem som
 MUSICA=${MUSICA:-}                                                           # música original (opcional): continua no encerramento
-CUT=30; EN=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$ENC"); D=$(python3 -c "print(round($CUT+$EN,3))")
-S1=5.3; S2=20.5; SX=80; SY=200                                               # sticker: 5,3 s (logo depois do título) e 20,5 s (8,2 s cada), topo esquerdo
+CUT=${CUT:-30}; EN=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$ENC"); D=$(python3 -c "print(round($CUT+$EN,3))")
+S1=5.3; S2=20.5; SX=${SX:-80}; SY=${SY:-200}                                               # sticker: 5,3 s (logo depois do título) e 20,5 s (8,2 s cada), topo esquerdo
 TIT=${TIT:-/home/user/recebidos/d0112/tit}                                     # abertura: titulo_frames.py (0-6 s)
 FC="[0:v]trim=0:$CUT,setpts=PTS-STARTPTS,fps=60,format=gbrp[v0];"
 FC+="[5:v]fps=60,format=gbrp,tpad=stop_mode=add:stop_duration=$CUT:color=black[luz];"
 FC+="[v0][luz]blend=all_mode=addition:shortest=1[v1];"
-FC+="[4:v]setpts=PTS-STARTPTS[tt];[v1][tt]overlay=0:0:eof_action=pass,fade=t=out:st=$(python3 -c "print($CUT-0.7)"):d=0.7,setsar=1[base];"
+FC+="[4:v]setpts=PTS-STARTPTS[tt];[v1][tt]overlay=0:0:eof_action=${TIT_FIM:-pass},fade=t=out:st=$(python3 -c "print($CUT-0.7)"):d=0.7,setsar=1[base];"
 FC+="[1:v]fps=60,scale=2160:3840:flags=lanczos,setsar=1,setpts=PTS-STARTPTS[enc];"
 FC+="[base][enc]concat=n=2:v=1:a=0[b0];"
 FC+="[2:v]setpts=PTS+$S1/TB[st1];[3:v]setpts=PTS+$S2/TB[st2];"

@@ -232,3 +232,4 @@ quase não conta: o feed não usa miniatura; ajuda na página do canal e na busc
   (−4,4 dB, descida suave de 0,6 s) e some no fim. ⚠️ O áudio do vídeo do CapCut termina junto com o corte → usar a
   **música original** do Suno alinhada sozinha (`projetos/short-deserto-capcut/alinhar.py`; ex.: começa em 82,528 s):
   `MUSICA=<musica.mp3> ./montar.sh <video> <saida>`.
+- ★ **Título da música sempre fixo no canto superior depois da animação, no longo E nos Shorts** (pedido de 07/12/2026), sem cobrir imagem nem legenda.

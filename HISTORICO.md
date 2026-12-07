@@ -206,3 +206,14 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - Gasto: 1.154 créditos grátis do ElevenLabs (20 frases). Sobram 493 até 19/12.
 - Pendente: aprovação do usuário → reenviar ao vidIQ e trocar a mídia dos 5 rascunhos (07–11/12, 20h).
 - Aprovado pelo usuário. Vídeos novos enviados ao vidIQ e trocados nos rascunhos. Agendados (privados até a hora): Short 1 07/12 20h (RTI-cNi3xfY), Short 2 08/12 20h (j7BF3_T2AGQ), Short 3 09/12 20h (KUcI9B8U1-c). Shorts 4 e 5 (10 e 11/12) ficam para 07/12 de manhã (limite de 3 envios/dia do vidIQ) — lembrete automático marcado.
+
+### 07/12/2026 — FIRE & GRACE: "O Quarto Homem" (longo + Short + miniaturas)
+- Longo 16:9 (4:59): receita 17.1 (`projetos/clipe-quarto-homem/`). Título "O quarto / HOMEM" animado que sobe e fica fixo no alto com sombra atrás (o fogo amarelo apagava o título); brilho bem baixo (a arte já é clara); brasas subindo; karaokê com a letra oficial; sticker 3×. -14 LUFS. Cópia CRF 20 (256 MB) para enviar.
+- Tempos das palavras **grátis**: faster-whisper "medium" local + `alinhar_letra.py` (letra oficial casada com a transcrição, 434/434). Para isso o usuário aprovou liberar o Hugging Face no ambiente (huggingface.co, us.aws.cdn.hf.co, cas-server.xethub.hf.co e outros). Não gasta mais o ElevenLabs Scribe.
+- Short (39 s): vídeo CapCut do usuário + `short-deserto-capcut/montar.sh` (agora com `CUT=` e `CURSIVA=`/`FORTE=` no título); música original continua no encerramento, mais baixa.
+- Miniaturas (`miniaturas.py`): cursiva branca + HOMEM amarelo + selo LOUVOR, longo e Short.
+- Pendente: aprovação do usuário e publicação (longo antes, Short com "Vídeo relacionado" = longo).
+- Ajuste pedido: **título fixo no canto superior** depois da animação, no longo e no Short. Longo: canto superior esquerdo (x 0,14, y 0,085) com sombra atrás. Short: `FIXAR=x,y,escala` no `titulo_frames.py` + `TIT_FIM=repeat` no `montar.sh` (fica até o encerramento); sticker desceu para baixo do título (`SX=563 SY=420`).
+- ✅ **Aprovado ("Ficou muito bom") e agendado no Metricool** com o modelo de SEO do usuário (10 hashtags no início, tags amplas PT/EN, título limpo "O QUARTO HOMEM 🔥", IA = Sim, Música, não é para crianças): **longo 07/12 19h40** (post 457114524) e **Short 07/12 20h** (post 457114622). Vídeos enviados ao armazenamento do vidIQ (grátis) para ter link público.
+- Miniaturas **não** foram pelo Metricool (ele só aceita link público de imagem): o usuário troca no Studio depois que publicar. Pendente com o usuário: miniatura, "Vídeo relacionado" do Short = longo, comentário fixado.
+- ✅ **07/12 (manhã):** Vice City Shorts 4 e 5 enviados pelo vidIQ (privados até a hora): Short 4 10/12 20h (x409IogY21M), Short 5 11/12 20h (uG_c7rhJGTU). Os 5 Shorts de Vice City estão agendados de 07 a 11/12, 20h. Sobra 1 envio do vidIQ hoje (renova à meia-noite do Pacífico).

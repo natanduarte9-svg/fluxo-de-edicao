@@ -402,3 +402,8 @@ Receita do clipe "No deserto, Ele venceu" (`projetos/clipe-no-deserto/`), usar e
 - **Hashtags:** **exatamente 15** na descrição (16+ = o YouTube ignora todas). As 3 primeiras aparecem acima do título.
   Shorts: começar por `#Shorts`.
 - Retenção: gancho na 1ª linha da descrição, comentário fixado com pergunta, Short com "Vídeo relacionado" = o longo.
+
+### 17.2 Tempos da letra sem gastar créditos (07/12/2026)
+`faster-whisper` "medium" no venv do lemo-opuscar (`HF_HUB_DISABLE_XET=1`), `word_timestamps=True`, depois
+`projetos/clipe-quarto-homem/alinhar_letra.py <pasta>` casa a letra oficial (`letra.txt`, que o Suno grava dentro do MP3
+na tag `lyrics`) com os tempos → `palavras_letra.json` para o `legendas_karaoke.py`. ~5 min de CPU para 5 min de música.
