@@ -5,7 +5,7 @@ sys.path.insert(0, "/home/user/fluxo-de-edicao/ferramentas")
 from titulo_animado import Titulo
 OUT = sys.argv[1]; W, H, FPS, DUR = (int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), float(sys.argv[5])) if len(sys.argv) > 5 else (2160, 3840, 30, 6.0)
 os.makedirs(OUT, exist_ok=True)
-T = Titulo(W, H, cursiva="No deserto,", forte="ELE VENCEU", linha="FIRE & GRACE", t0=0.25, t_saida=4.5, cy=0.60, tam=0.52)
+T = Titulo(W, H, cursiva=os.environ.get("CURSIVA", "No deserto,"), forte=os.environ.get("FORTE", "ELE VENCEU"), linha="FIRE & GRACE", t0=0.25, t_saida=4.5, cy=0.60, tam=0.52)
 T.dc = 0.07; T.tf = T.t0 + len(T.c) * T.dc + 0.2; T.df = 0.06; T.tl = T.tf + len(T.f) * T.df + 0.25
 T.claroes = [(T.tc + 0.2, 0.7, 0.0), (T.tf + 0.15, 0.8, 1.7), (4.6, 0.9, 3.1)]
 vw = cv2.VideoWriter(f"{OUT}/luz.mp4", cv2.VideoWriter_fourcc(*"mp4v"), FPS, (W, H))

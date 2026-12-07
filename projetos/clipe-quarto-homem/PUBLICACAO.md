@@ -22,3 +22,11 @@ Música e imagens criadas com IA (FIRE & GRACE).
 
 **Configurações:** Público · IA = SIM · Não é para crianças · Categoria Música · Miniatura = a imagem 16:9 do usuário.
 **Comentário fixado:** "Em qual fornalha você está passando hoje? Deus está com você nela. 🔥🙏"
+
+## Short (9:16, 39 s) — vídeo do usuário (CapCut) + nosso acabamento
+Montado com `projetos/short-deserto-capcut/montar.sh` (CUT=33.2, música alinhada em 205,6 s; título "O quarto / HOMEM"
+na abertura; sticker 2×; encerramento oficial com a música −4,4 dB). Termina logo depois de "O Deus da fornalha comigo está!".
+**Título:** O QUARTO HOMEM 🔥
+**Descrição:** as mesmas 10 hashtags no início + "Tem um quarto Homem nesta fornalha! 🔥 Assista o louvor completo: [link do longo]" + identidade do canal + "comente o que Deus falou com você".
+**Tags:** as mesmas do longo + shorts, gospel shorts, louvor shorts.
+Público · IA = SIM · Não é para crianças · **Vídeo relacionado = o longo** · Miniatura: `miniatura Short - O QUARTO HOMEM.jpg`.
