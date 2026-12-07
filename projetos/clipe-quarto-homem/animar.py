@@ -18,7 +18,7 @@ REFROES = [(13.3, 43.6), (92.7, 124.0), (191.9, 238.0)]
 STICKERS = [9.8, DUR / 2 - 4, DUR - 12.0]          # começo (depois do título), meio, fim
 # título animado na introdução (antes da voz, que entra em 13,3 s)
 TIT = Titulo(OW, OH, cursiva="O quarto", forte="HOMEM", linha="FIRE & GRACE", t0=1.0, cy=0.62,
-             fixar=dict(t=7.0, dur=1.4, escala=0.5, y=0.085, x=0.5))   # aparece no meio, sobe e fica fixo no alto
+             fixar=dict(t=7.0, dur=1.4, escala=0.45, y=0.085, x=0.14))   # canto superior esquerdo (pedido do usuário)   # aparece no meio, sobe e fica fixo no alto
 # sticker do canal (feito pelo usuário no CapCut, fundo verde recortado: sticker_fg/, 8,2 s);
 # sem ele, usa o sticker genérico (ferramentas/sticker-inscreva.py, 10 s)
 ST_DIR, ST_ESC, ST_XY = (("sticker_fg", 0.47, (1418, 18)) if os.path.isdir(f"{P}/sticker_fg") else ("sticker", 0.66, (36, 150)))
@@ -53,7 +53,7 @@ VIG = np.clip(1.0 - 0.42 * np.clip(v, 0, 1.6) ** 1.4, 0, 1)
 rng = np.random.RandomState(7)
 GRAO = [cv2.GaussianBlur(rng.randint(0, 255, (OH, OW), np.uint8), (0, 0), 0.6) for _ in range(6)]
 GRAO = [cv2.merge([g, g, g]) for g in GRAO]
-SOMBRA = 1 - 0.55 * np.exp(-((vx - OW * 0.5) / (OW * 0.20)) ** 2 - ((vy - OH * 0.085) / (OH * 0.11)) ** 2)   # escurece atrás do título fixo
+SOMBRA = 1 - 0.55 * np.exp(-((vx - OW * 0.14) / (OW * 0.16)) ** 2 - ((vy - OH * 0.085) / (OH * 0.11)) ** 2)   # escurece atrás do título fixo
 
 # ---------- câmera: (tempo, zoom, âncora x, âncora y) com transição suave ----------
 # âncora y = 0: o zoom cresce para baixo, os personagens não sobem para o título fixo no alto
