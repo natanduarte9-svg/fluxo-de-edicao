@@ -233,3 +233,12 @@ quase não conta: o feed não usa miniatura; ajuda na página do canal e na busc
   **música original** do Suno alinhada sozinha (`projetos/short-deserto-capcut/alinhar.py`; ex.: começa em 82,528 s):
   `MUSICA=<musica.mp3> ./montar.sh <video> <saida>`.
 - ★ **Título da música sempre fixo no canto superior depois da animação, no longo E nos Shorts** (pedido de 07/12/2026), sem cobrir imagem nem legenda.
+
+- ★ **Mini documentários (11/12/2026):** abrir com o **título animado** do canal (cursiva + palavra forte, some em ~4 s) e usar o **sticker novo do canal** (leão + SUBSCRIBE, `sticker_fg`) no **começo, meio e convite final** — não mais o sticker antigo "Inscreva-se".
+
+## ★★ Mini documentário a partir do vídeo pronto do usuário (A Tentação de Jesus, 11/12/2026 — aprovado)
+- Receita completa: `GUIA-PRODUCAO.md` seção 19. Modelo: `projetos/tentacao-cristo/v2-thalita/`.
+- Narração: texto do usuário palavra por palavra, voz que ele escolher (aprovada: **Thalita**), uma parte por cena, cada parte
+  no trecho que mostra o que ela diz; cena dura a fala.
+- Abertura com título animado que some; mini títulos + referência dourada por cena; **sticker novo 3× (começo, meio, convite)**.
+- **Trilha alta: ~55% da voz na fala**, descendo e subindo devagar — o usuário quer a música presente para dar emoção.

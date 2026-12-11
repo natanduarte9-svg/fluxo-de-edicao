@@ -299,6 +299,7 @@ O usuário pediu trilha **"mais envolvente, acolhedora, emocional, um pouco mais
 - Progressão emocional **Bm–G–D–A** (vi–IV–I–V), com Em/A de passagem; resolve em ré maior no fim.
 - **Crescendo por cena** (intensidade 0,3 → 0,8): só piano e cordas graves no começo; violoncelo no louvor; violinos a partir do clímax; melodia nos violinos no final; harpa e sino na última nota.
 - Clímax (ex.: terremoto) **numa troca de acorde** (grade alinhada), com subida de tímpano e trêmulo; impacto quente, sem metais estridentes.
+- ★ **3º e 4º ajustes (11/12/2026, "mais alta, mesmo com a narração, para dar emoção" e "ainda está baixa"):** trilha a **~55% da voz na fala** (−5 dB), +1 dB nos intervalos, corte 1,5–4 kHz de 65% na fala, descida/subida **gradual (~1,8 s, começa 0,5 s antes da fala)**, mantendo o corte 1,5–4 kHz. Modelo: `projetos/tentacao-cristo/v2-thalita/mix.py`.
 - **Volume aprovado pelo usuário (2º ajuste, "mais alta um pouco"):** trilha a ~24% da voz na fala (−12,5 dB) e −4,5 dB nos intervalos, **com a faixa 1,5–4 kHz da trilha reduzida pela metade só enquanto há fala** (abre espaço para a voz ser entendida mesmo com a música mais alta). Fade de 1,2 s na entrada e 2 s na saída. Histórico: 13% → 18% → 24%.
 - ★ **Quando o usuário manda uma música dele (Suno), ela vira a trilha** (24/11/2026: "Prayer at Midnight" no Paulo e Silas). Analisar a curva de energia (início calmo, crescimento, parte cheia, respiro, clímax final) e **montar dois trechos**: do início da música até perto da frase final, e o **clímax final da música** encaixado para terminar junto com o vídeo (`acrossfade` de 1,5 s). Mesmo ducking (≈24% + corte 1,5–4 kHz na fala). Crédito na descrição: nome da música + FIRE & GRACE.
 - ⚠️ **Só mandar o vídeo depois que o ffmpeg terminar** (comando longo vai para segundo plano; esperar o aviso de conclusão). Em 24/11 um arquivo foi enviado antes de terminar e precisou ser reenviado.
@@ -407,3 +408,33 @@ Receita do clipe "No deserto, Ele venceu" (`projetos/clipe-no-deserto/`), usar e
 `faster-whisper` "medium" no venv do lemo-opuscar (`HF_HUB_DISABLE_XET=1`), `word_timestamps=True`, depois
 `projetos/clipe-quarto-homem/alinhar_letra.py <pasta>` casa a letra oficial (`letra.txt`, que o Suno grava dentro do MP3
 na tag `lyrics`) com os tempos → `palavras_letra.json` para o `legendas_karaoke.py`. ~5 min de CPU para 5 min de música.
+
+## 19. Mini documentário a partir do VÍDEO PRONTO do usuário (A Tentação de Jesus, 11/12/2026 — aprovado: "Ficou muito bom")
+Modelo: `projetos/tentacao-cristo/v2-thalita/` (versão aprovada). O usuário manda: o vídeo 9:16 já com as cenas (60 fps),
+a trilha dele, o texto da narração e os mini títulos + referências por cena.
+1. **Diagnóstico da narração dele:** transcrever (faster-whisper) e medir pausas (`silencedetect`). Se a fala estiver espremida
+   (frases coladas, trechos de vídeo sem fala) → **refazer com a voz escolhida usando o TEXTO DELE palavra por palavra**
+   (ele autorizou). Não dá para separar frases sobrepostas sem cortar palavras.
+2. **Mapear cenas por conteúdo, não pelos tempos que ele escreve:** folha de contato a cada 5 s + medida da troca de imagem
+   (diferença média entre quadros a 4 fps) para achar os cortes; cada parte do texto vai para o trecho que MOSTRA o que ela diz
+   (ex.: "rejeitou o tentador" no gesto da mão). Um trecho pode ser reaproveitado; um trecho sem fala pode ficar de fora.
+3. **Voz por cena** (`voz.py`, partes com pausa dramática) → `linha.py`: **cada cena dura a sua fala** (pré 0,45 s, pós até 4 s);
+   o trecho do vídeo é **esticado** (câmera lenta) ou **acelerado até 25%** (passou disso, corta o fim do trecho).
+4. **`retime.py`:** vídeo 60 fps → câmera lenta até 2× **sem quadros inventados** (só `setpts` + `fps=30`);
+   acima de 1,9× usa `minterpolate` (quadros intermediários).
+5. **Abertura:** título animado do canal (`ferramentas/titulo_animado.py`: cursiva + palavra forte, tam 0,74 em 1080×1920,
+   cy 0,5) que **entra rápido e some em ~4 s**; o mini título da cena 1 só entra aos 5 s.
+6. **Mini títulos** em Cinzel + referência dourada logo abaixo, por cena. Título longo quebra com `|` no lugar certo
+   ("2ª TENTAÇÃO:|TESTAR A DEUS", "A CHEGADA|DO TENTADOR") — nunca deixar uma palavra sozinha na 2ª linha.
+   Cena sem referência no texto do usuário: escolher um versículo que combine e **avisar** quais foram.
+7. **Sticker novo do canal** (leão + SUBSCRIBE + like + sino, `/home/user/clipe-deserto/sticker_fg`, 700 px de largura)
+   **3 vezes: começo (5 s), meio e convite final** — no começo/meio fica embaixo (y≈1180, acima da legenda, sem cobrir rosto);
+   no convite, no alto (y≈330) acima de "QUAL HISTÓRIA VOCÊ QUER VER AQUI?". Não usar mais o sticker antigo "Inscreva-se".
+8. **Trilha do usuário:** início da música + **final dela fechando junto com o vídeo** (acrossfade 1,5 s).
+   **Volume aprovado: ~55% da voz durante a fala** (−5 dB), +1 dB nos respiros, **descida/subida gradual** (~1,8 s,
+   começa 0,5 s antes da fala) e corte de 65% na faixa 1,5–4 kHz da trilha só durante a fala (voz continua clara).
+   Histórico de pedidos: 24% → 30% → 39% → 55% ("quero que escutem a trilha também, sem atrapalhar a narração").
+9. **Revisão:** folha de contato a cada 4–5 s (títulos, quebras de linha, sticker, cartão final), −14 LUFS; refazer só os
+   quadros do trecho corrigido (`render.py ini fim`) e recodificar.
+10. **Duração:** Shorts aceitam até 3 min (vertical). Texto completo do usuário vale mais que a meta; avisar que Short longo
+    tende a reter menos e que Short > 1 min com reivindicação de Content ID é bloqueado (música própria do Suno: ok).
