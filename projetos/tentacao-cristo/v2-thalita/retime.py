@@ -10,7 +10,7 @@ for k, c in enumerate(L.CENAS[:9], 1):
     meta[k] = c["ini"] - (a - s0) * f
     os.makedirs(f"{W}/q{k}", exist_ok=True)
     cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{s0:.3f}", "-t", f"{s1 - s0:.3f}", "-i", SRC, "-an",
-           "-vf", f"setpts=(PTS-STARTPTS)*{f:.5f},fps=30", "-q:v", "2", f"{W}/q{k}/%05d.jpg"]
+           "-vf", f"setpts=(PTS-STARTPTS)*{f:.5f}," + ("minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if f > 1.9 else "fps=30"), "-q:v", "2", f"{W}/q{k}/%05d.jpg"]
     procs.append(subprocess.Popen(cmd))
 for p in procs: p.wait()
 json.dump(meta, open(f"{W}/q_meta.json", "w"))
