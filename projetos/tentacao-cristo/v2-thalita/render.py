@@ -260,7 +260,22 @@ def cta_layers(t):
         out.append(fade_layer(lay, min(1, k * 1.5)))
     return out
 
-STK = sorted(glob.glob("/home/user/projeto_paulo/sticker/s*.png")); T_STK = L.T_INSCREVA - 1.6
+# sticker novo do canal (leão + SUBSCRIBE + like + sino), 8,2 s: começo, meio e convite final (pedido de 11/12/2026)
+STK = sorted(glob.glob("/home/user/clipe-deserto/sticker_fg/s*.png")); STK_W = 700
+_stk = {}
+def stk_frame(j):
+    if j not in _stk:
+        im = Image.open(STK[j]).convert("RGBA"); im = im.resize((STK_W, round(im.height * STK_W / im.width)), Image.LANCZOS)
+        if len(_stk) > 300: _stk.clear()
+        _stk[j] = im
+    return _stk[j]
+STICKERS = [(5.0, 1180), (L.DUR / 2 - 4.1, 1180), (L.T_INSCREVA - 1.6, 330)]   # (início, y)
+# abertura: título animado "A tentação / DE JESUS" (o mesmo dos clipes), entra rápido e some
+sys.path.insert(0, "/home/user/fluxo-de-edicao/ferramentas")
+from titulo_animado import Titulo
+TA = Titulo(W, H, cursiva="A tentação", forte="DE JESUS", linha="FIRE & GRACE", t0=0.25, t_saida=4.0, cy=0.50, tam=0.74)
+TA.dc = 0.07; TA.tf = TA.t0 + len(TA.c) * TA.dc + 0.2; TA.df = 0.06; TA.tl = TA.tf + len(TA.f) * TA.df + 0.25
+TA.claroes = [(TA.tc + 0.2, 0.7, 0.0), (TA.tf + 0.15, 0.8, 1.7), (4.1, 0.9, 3.1)]
 
 # ---------------- quadro final ----------------
 def frame(i):
@@ -296,12 +311,16 @@ def frame(i):
     img = img + rng.normal(0, 0.012, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1)
     # fade final
     img = img * (1 - smooth((t - (L.DUR - 0.8)) / 0.8)) * smooth(t / 0.25 + 0.6)
+    lz = TA.clarao(t)
+    if lz is not None: img = img + lz[..., ::-1].astype(np.float32) / 255
     out = Image.fromarray((np.clip(img, 0, 1) * 255 + 0.5).astype(np.uint8)).convert("RGBA")
+    la = TA.camada(t)
+    if la is not None: out.alpha_composite(Image.fromarray(la).convert("RGBA"))
     # referência discreta de cada cena (no topo)
     for k in range(1, 10):
         c = L.CENAS[k - 1]
         if not (c["ini"] - 0.5 <= t <= c["fim"] + 0.5): continue
-        ti = c["ini"] + (0.15 if k > 1 else 0.4); tf = (L.T_FINAL + 0.3) if k == 9 else c["fim"] - 0.35
+        ti = c["ini"] + (0.15 if k > 1 else 5.0); tf = (L.T_FINAL + 0.3) if k == 9 else c["fim"] - 0.35
         ar = smooth((t - ti) / 0.5) * (1 - smooth((t - tf) / 0.45))
         if ar <= 0: continue
         tl, ye = title_layer(k)
@@ -344,9 +363,9 @@ def frame(i):
             la = fade_layer(cap_layer(gi, n_on), ga)
             if la: out.alpha_composite(la)
     # sticker "Inscreva-se" (acompanha a fala "se inscrever")
-    j = int((t - T_STK) * FPS)
-    if STK and 0 <= j < len(STK):
-        out.alpha_composite(Image.open(STK[j]).convert("RGBA"), (160, 110))
+    for t0, y in STICKERS:
+        j = int((t - t0) * FPS)
+        if 0 <= j < len(STK): out.alpha_composite(stk_frame(j), ((W - STK_W) // 2, y))
     out.convert("RGB").save(f"{OUT}/{i:05d}.jpg", quality=93)
 
 if __name__ == "__main__":

@@ -233,3 +233,5 @@ quase não conta: o feed não usa miniatura; ajuda na página do canal e na busc
   **música original** do Suno alinhada sozinha (`projetos/short-deserto-capcut/alinhar.py`; ex.: começa em 82,528 s):
   `MUSICA=<musica.mp3> ./montar.sh <video> <saida>`.
 - ★ **Título da música sempre fixo no canto superior depois da animação, no longo E nos Shorts** (pedido de 07/12/2026), sem cobrir imagem nem legenda.
+
+- ★ **Mini documentários (11/12/2026):** abrir com o **título animado** do canal (cursiva + palavra forte, some em ~4 s) e usar o **sticker novo do canal** (leão + SUBSCRIBE, `sticker_fg`) no **começo, meio e convite final** — não mais o sticker antigo "Inscreva-se".
