@@ -6,7 +6,7 @@ _W = json.load(open(f"{D}/voz/words.json"))
 # titulo, ref (do usuário), trecho do vídeo original [a, b] em segundos
 CENAS = [
     dict(titulo="40 DIAS NO DESERTO", ref="MATEUS 4:1-2", src=(0.0, 10.0), pre=0.5),
-    dict(titulo="A CHEGADA DO TENTADOR", ref="MATEUS 4:3", src=(10.0, 20.0), pre=0.45),
+    dict(titulo="A CHEGADA|DO TENTADOR", ref="MATEUS 4:3", src=(10.0, 20.0), pre=0.45),
     dict(titulo="A PRIMEIRA TENTAÇÃO", ref="MATEUS 4:3-4", src=(20.0, 30.0), pre=0.45),
     dict(titulo="A TENTAÇÃO DO PODER", ref="MATEUS 4:8-9", src=(50.0, 60.0), pre=0.45),
     dict(titulo="A RESISTÊNCIA DE JESUS", ref="HEBREUS 4:15", src=(39.25, 50.0), pre=0.45),
