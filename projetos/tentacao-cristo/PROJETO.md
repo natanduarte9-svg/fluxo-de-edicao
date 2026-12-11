@@ -26,4 +26,4 @@ Cenas v2 (trecho do vídeo original → mini título · referência):
 10. convite (último quadro) + sticker novo
 
 Ajustes pedidos: título animado na abertura; sticker novo 3×; trilha 30% → 39% → 55% da voz.
-Pendente: publicação (título, descrição, tags no modelo de SEO; playlist "Mini Documentários").
+Publicação: manual, pelo usuário (texto de SEO entregue no chat).
