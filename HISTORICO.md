@@ -230,3 +230,4 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - Trilha subida de novo a pedido ("ainda está baixa"): **~55% da voz na fala** (−5 dB), +1 dB nos respiros, corte 1,5–4 kHz da trilha mais forte na fala (65%). Pendente: aprovação.
 - ✅ **Aprovado: "Ficou muito bom"** (versão 2, Thalita, trilha a 55%). Tudo o que aprendemos foi para o `GUIA-PRODUCAO.md` seção 19, o manifesto FIRE & GRACE e `projetos/tentacao-cristo/PROJETO.md`. O usuário vai baixar e publicar manualmente (passei título, descrição e tags no modelo de SEO).
 - Dúvida do usuário: 2:07 ainda é Short? Sim (até 3 min, vertical, desde out/2024); Short longo retém menos e, acima de 1 min, reivindicação de Content ID bloqueia.
+- Miniatura do Short (`projetos/tentacao-cristo/miniatura.py`): quadro do tentador oferecendo a pedra (16 s do vídeo) + "A tentação" cursiva + "DE JESUS" amarelo + selo vermelho MATEUS 4 (escala 0,7 para não encostar nas bordas).
