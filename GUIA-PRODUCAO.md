@@ -438,3 +438,15 @@ a trilha dele, o texto da narração e os mini títulos + referências por cena.
    quadros do trecho corrigido (`render.py ini fim`) e recodificar.
 10. **Duração:** Shorts aceitam até 3 min (vertical). Texto completo do usuário vale mais que a meta; avisar que Short longo
     tende a reter menos e que Short > 1 min com reivindicação de Content ID é bloqueado (música própria do Suno: ok).
+
+## 20. Referência do usuário (12/12/2026): "histórias em capítulos" — o que aprender (sem copiar)
+Gravação de tela de um vídeo longo de outro canal (quadros em `manifestos/assets/ref-historias-capitulos.jpg`):
+"como morreu cada inimigo de Jesus", ~14 min, **ilustração estilo livro de histórias/quadrinho** (traço preto, cores chapadas),
+uma imagem por personagem com movimento leve, narração contínua e **capítulos** (Abertura, Herodes, Antipas, Pilatos, Caifás,
+Calígula, Nero, Domiciano, Galério, Juliano, Saulo, Conclusão).
+**Técnicas:** (1) gancho de 3 frases com os destinos mais chocantes, sem dizer quem ("Um foi devorado por vermes ainda vivo…");
+(2) **laço aberto**: "Quem foi isso? Eu te conto no final" → segura até o fim; (3) formato **lista de personagens**, cada um
+um capítulo curto (fato histórico + virada + detalhe curioso); (4) fontes citadas na fala ("segundo o historiador Flávio
+Josefo…"); (5) conclusão que amarra a lição; (6) capítulos no YouTube (descrição com 0:00 Abertura…) ajudam busca e retenção.
+**Nosso jeito:** tema e texto próprios, nossas vozes (Antonio/Thalita), trilha do usuário, título animado, sticker do canal,
+referências bíblicas na tela. Longo 16:9 com capítulos + Shorts de 1 personagem cada (o Short chama para o longo).
