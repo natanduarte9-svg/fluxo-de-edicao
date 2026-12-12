@@ -242,3 +242,12 @@ quase não conta: o feed não usa miniatura; ajuda na página do canal e na busc
   no trecho que mostra o que ela diz; cena dura a fala.
 - Abertura com título animado que some; mini títulos + referência dourada por cena; **sticker novo 3× (começo, meio, convite)**.
 - **Trilha alta: ~55% da voz na fala**, descendo e subindo devagar — o usuário quer a música presente para dar emoção.
+
+## Formato "histórias em capítulos" — estilo livro ilustrado em aquarela (12/12/2026)
+Projeto modelo: `projetos/apostolos-capitulos/teste-aquarela/` (render.py 16:9 e render_v.py 9:16).
+- ★ **SEM som nas trocas de tela** (pedido do usuário, 12/12): nada de pincel, folha virando ou batida
+  junto da transição. Efeitos só quando fazem parte da cena (ex.: trovão no relâmpago).
+- ★ **Trilha um pouco mais alta para envolver** (12/12): ~57% da voz na fala (−5 dB), +2 dB nos intervalos.
+- ★ **Sempre entregar as duas versões: 16:9 e 9:16.** Na 9:16 a página fica em pé: referência no topo,
+  ilustração numa prancha com bordas pintadas (câmera passeia por ela), legenda em até 2 linhas logo
+  abaixo (y≈1400, fora dos botões do Shorts), cartões refeitos na vertical.

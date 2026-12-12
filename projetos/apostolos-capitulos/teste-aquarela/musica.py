@@ -67,12 +67,8 @@ def pincel(d=1.0, v=0.5):
 def folha(v=0.6):
     y = X.bp(X.noise(0.45), 600, 5000) * X.env_exp(0.45, 0.12) + 0.4 * np.pad(X.whoosh(0.4), (0, 2400))[:len(X.t_(0.45))]
     return X.norm(y, v)
-for c in L.CENAS[1:]:
-    if c["tr"] == "page": X.add(fx, folha(0.5).astype(np.float32), c["ini"], 0.55, 0.3)
-    else: X.add(fx, pincel(1.0, 0.5).astype(np.float32), c["ini"] + 0.05, 0.35, -0.3 if c["tr"] == "wipe" else 0)
-X.add(fx, pincel(1.4, 0.5).astype(np.float32), 0.1, 0.35, 0)
+# (pedido do usuário, 12/12: SEM som nas trocas de tela — nada de pincel, folha ou batida de selo)
 tr = X.lp(X.rumble(3.5), 220); tr = X.norm(tr, 0.8)
 X.add(fx, tr.astype(np.float32), T_RAIO + 0.1, 0.55, 0.2)
-X.add(fx, X.norm(X.thump(1.0, 60), 0.7).astype(np.float32), T_SELO, 0.45, 0)
 sf.write(W + "/audio/efeitos.wav", fx, X.SR)
 print("ok", len(ev), "eventos; selo %.2f raio %.2f espada %.2f" % (T_SELO, T_RAIO, T_ESP))
