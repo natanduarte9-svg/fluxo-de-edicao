@@ -244,3 +244,6 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - **Pendente:** opinião do usuário sobre o teste; decidir se o vídeo longo terá todos os 12 capítulos
   (~12–15 min) e os Shorts por capítulo. ⚠️ Para as ilustrações dos outros capítulos (~8 por capítulo)
   faltam créditos do vidIQ até 27/12 — avaliar outra ferramenta grátis ou esperar a renovação.
+- (12/12, 2ª rodada) Pedido do usuário: **sem som nas trocas de tela**, **trilha um pouco mais alta** (48% → ~57%)
+  e **versão 9:16**. Feito: `render_v.py` (página em pé, prancha com a ilustração, legenda em 2 linhas em y≈1400).
+  Entregues 16:9 e 9:16 em `entregas/apostolos/`. Regras anotadas no manifesto FIRE & GRACE.
