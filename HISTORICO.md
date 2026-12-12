@@ -247,3 +247,4 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - (12/12, 2ª rodada) Pedido do usuário: **sem som nas trocas de tela**, **trilha um pouco mais alta** (48% → ~57%)
   e **versão 9:16**. Feito: `render_v.py` (página em pé, prancha com a ilustração, legenda em 2 linhas em y≈1400).
   Entregues 16:9 e 9:16 em `entregas/apostolos/`. Regras anotadas no manifesto FIRE & GRACE.
+- (12/12) Aprovado: "Ficou exatamente conforme eu queria". Feitas miniaturas (longo e Short, padrão do canal: cursiva + TIAGO? amarelo + selo OS 12 APÓSTOLOS · CAP. 1) e PUBLICACAO.md (modelo de SEO). O usuário publica manualmente. Próximo: Capítulo 2 (Pedro).
