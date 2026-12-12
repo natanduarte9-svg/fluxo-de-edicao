@@ -231,3 +231,16 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - ✅ **Aprovado: "Ficou muito bom"** (versão 2, Thalita, trilha a 55%). Tudo o que aprendemos foi para o `GUIA-PRODUCAO.md` seção 19, o manifesto FIRE & GRACE e `projetos/tentacao-cristo/PROJETO.md`. O usuário vai baixar e publicar manualmente (passei título, descrição e tags no modelo de SEO).
 - Dúvida do usuário: 2:07 ainda é Short? Sim (até 3 min, vertical, desde out/2024); Short longo retém menos e, acima de 1 min, reivindicação de Content ID bloqueia.
 - Miniatura do Short (`projetos/tentacao-cristo/miniatura.py`): quadro do tentador oferecendo a pedra (16 s do vídeo) + "A tentação" cursiva + "DE JESUS" amarelo + selo vermelho MATEUS 4 (escala 0,7 para não encostar nas bordas).
+
+## 12/12/2026 — Novo formato "histórias em capítulos" (referência do usuário) + teste em aquarela
+- O usuário mandou um vídeo de referência (gravação de tela: "como morreu cada inimigo de Jesus", capítulos,
+  gancho "eu te conto no final", ilustração de livro). Técnicas anotadas no `GUIA-PRODUCAO.md` (seção 20), sem copiar.
+- Propus 3 estilos; **ele escolheu livro ilustrado (aquarela) e voz do Antonio**. Tema escolhido por mim (ele deixou):
+  **"Como terminou a vida de cada apóstolo"**. Projeto: `projetos/apostolos-capitulos/` (detalhes no PROJETO.md).
+- Feito o **teste: abertura + Capítulo 1 (Tiago)**, 16:9, 2:03, −15 LUFS, sem quadros pretos (só o fim).
+  8 ilustrações no vidIQ (96 créditos; **sobraram 5 até o dia 27**). Trilha original (piano + cordas), efeitos de pincel/folha/trovão.
+- Revisão: a 2ª linha do título entrava tarde (a página virava antes) → adiantada.
+- Entrega: `entregas/apostolos/` (mestre e cópia leve).
+- **Pendente:** opinião do usuário sobre o teste; decidir se o vídeo longo terá todos os 12 capítulos
+  (~12–15 min) e os Shorts por capítulo. ⚠️ Para as ilustrações dos outros capítulos (~8 por capítulo)
+  faltam créditos do vidIQ até 27/12 — avaliar outra ferramenta grátis ou esperar a renovação.

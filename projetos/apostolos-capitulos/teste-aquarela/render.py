@@ -192,8 +192,8 @@ def cena_titulo(t, c, k):
     poe(fr, texto("uma história em capítulos", "Caveat.ttf", 58, 500), 960, 268, SEPIA, revel=eio((s - 0.9) / 1.0), centro=True)
     w1 = L.acha(4, "como"); w2 = L.acha(4, "cada")
     poe(fr, texto("COMO TERMINOU A VIDA", "Cormorant.ttf", 112, 700, 6), 960, 372, INK, revel=eio((t - w1 + 0.2) / 1.1), centro=True)
-    poe(fr, texto("DE CADA APÓSTOLO", "Cormorant.ttf", 150, 700, 8), 960, 490, VERM, revel=eio((t - w2 + 0.1) / 1.0), centro=True)
-    pontos(fr, 960, 760, 0, prog=eio((t - w2 - 0.6) / 0.8))
+    poe(fr, texto("DE CADA APÓSTOLO", "Cormorant.ttf", 150, 700, 8), 960, 490, VERM, revel=eio((t - w1 - 1.0) / 1.0), centro=True)
+    pontos(fr, 960, 760, 0, prog=eio((t - w1 - 2.0) / 0.8))
     poe(fr, texto("FIRE & GRACE", "IBMPlexMono-Regular.ttf", 26, None, 10), 960, 960, SEPIA, alfa=0.8 * eio((s - 1.5) / 0.8), centro=True)
     return fr * TEX
 def cena_capitulo(t, c, k):
