@@ -330,4 +330,7 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   final ainda picotava porque eu cortava em 119,16 s ("duvidou" / "e que"), onde não há silêncio → trecho inteiro.
   **Lição:** nunca dividir a voz onde o volume não cai; se o CapCut emendou, deixar emendado. Cartão com texto
   para ler: no mínimo ~4 s de tela parada. Vídeo: 2:26.
-- **Pendente:** capítulo 4 (Tomé); o usuário publica o cap. 3.
+- Usuário aprovou ("Ficou muito bom"). Miniaturas e textos de publicação reenviados em blocos de copiar e colar.
+- **Cap. 4 (Tomé) começado:** `projetos/apostolos-capitulos/cap4-tome/ROTEIRO-CAPCUT.md` (15 cenas, gancho do
+  cap. 5 = Bartolomeu) e `PROMPTS-GEMINI.md` (8 imagens; Tomé de túnica ocre).
+- **Pendente:** o usuário publica o cap. 3; gera voz (CapCut) e 8 imagens (Gemini) do Tomé e manda pelo Drive.
