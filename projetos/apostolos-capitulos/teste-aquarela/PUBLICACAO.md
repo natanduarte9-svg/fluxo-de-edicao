@@ -52,3 +52,16 @@ TAGS: (as mesmas do longo)
 - Criar a playlist **"Os 12 Apóstolos"** e pôr os dois.
 - No Short, "Vídeo relacionado" = o vídeo longo.
 - Fixar um comentário: "Qual apóstolo você quer ver no próximo capítulo? 👇"
+
+## TIKTOK (9:16)
+```
+Um dos apóstolos foi jogado num caldeirão de óleo fervente… e saiu vivo. 😳
+Mas o primeiro a morrer foi Tiago, o "filho do trovão". E ele terminou a vida perdoando quem o acusou. 🙏
+
+📖 Atos 12:1-2 · Eusébio, História Eclesiástica 2.9
+
+Parte 1 de 12 — me segue para ver como terminou a vida de cada apóstolo. Qual você quer ver primeiro? 👇
+
+#apostolos #historiabiblica #biblia #jesus #fe #cristao #gospel #evangelho #fyp #foryou
+```
+Ligar "Conteúdo gerado por IA". Fixar: "Qual apóstolo você quer ver no próximo vídeo? 👇"

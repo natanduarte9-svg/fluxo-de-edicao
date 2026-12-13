@@ -58,3 +58,18 @@ TAGS: (as mesmas do longo)
 - No Short, "Vídeo relacionado" = o vídeo longo.
 - Fixar um comentário: "Você já se sentiu como Pedro? Comente 'restaurado' 👇"
 - Na tela final do Cap. 1, apontar para este vídeo.
+
+## TIKTOK (9:16)
+```
+Ele andou sobre as águas. Negou Jesus três vezes. 💔
+E, segundo a tradição, pediu para morrer de cabeça para baixo… Por quê? 😳
+
+O homem que negou Jesus morreu se recusando a negá-lo. 🙏
+
+📖 Lucas 22:60-62 · João 21:15-19 · Eusébio, História Eclesiástica 3.1
+
+Parte 2 de 12 — me segue para ver como terminou a vida de cada apóstolo. Você já se sentiu como Pedro? 👇
+
+#apostolos #pedro #historiabiblica #biblia #jesus #fe #cristao #gospel #fyp #foryou
+```
+Capa: Jesus segurando Pedro nas águas. Ligar "Conteúdo gerado por IA". Fixar: "Você já se sentiu como Pedro? Comente 'restaurado' 🙏"
