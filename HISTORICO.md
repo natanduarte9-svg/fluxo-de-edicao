@@ -286,3 +286,10 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - Short Painel 39,5 s, −14 LUFS ("ESSA GANGUE ERROU FEIO!"), reaproveita 5 falas. Miniatura "NINGUÉM SAI?" (mira do sniper).
 - Entregas: `entregas/gta-gangue/`. **Pendente:** opinião do usuário; ele publica (Short com "vídeo relacionado" = longo).
   Mistério do Juízo Final continua esperando a gravação.
+- (13/12) **Revisão a pedido do usuário:** Short com **mais mortes de sniper** (14 s de mira, ~7 abates + killcam);
+  no longo, **cortada a caminhada nos trilhos** — da escada vai direto ao telhado, ele **pula do galpão e já entra
+  atirando** (fala nova do Will "E agora? Pula do telhado e entra atirando.", **42 créditos; sobram ~23 até 19/12**).
+  Partes agora: 01 sniper, 02 invasão, 03 mercadoria, 04 fuga. **Trilha de ação original** nos dois vídeos
+  (`trilha.py`: cordas rápidas, bumbo, caixa, metais, Ré menor 128 bpm, feita no sampler do lemo-opuscar, sem direitos
+  autorais), −9 dB abaixo do jogo e mais −10 dB sob a narração. Longo 5:41, −14,3 LUFS; Short 39,8 s, −14 LUFS.
+  `montar.py` aceita agora a chave `"musica": [wav, dB]`.
