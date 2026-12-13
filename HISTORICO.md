@@ -258,3 +258,6 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   em `entregas/apostolos/`. Pasta de trabalho: `/home/user/apostolos2`.
 - **Pendente:** opinião do usuário sobre o Cap. 2; Capítulo 3 (André, cruz em X) — imagens de novo pelo Gemini
   ou esperar o vidIQ renovar em 27/12.
+- (13/12) Pedido: **música de fundo ainda mais alta** → trilha a ~80% da voz (−2 dB na fala, +4 dB nos intervalos),
+  só o som foi trocado (vídeo copiado). Regra atualizada no manifesto. Passei títulos, tags, hashtags e o passo a passo
+  do comentário fixado.
