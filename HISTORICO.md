@@ -299,3 +299,9 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - (13/12) Miniatura do Short reclamada ("qualidade não ficou boa": recorte 380 px ampliado 2,8x). Refeita com
   **ampliação 4x por IA (Real-ESRGAN ONNX, grátis, `ferramentas/ampliar/`)** e recorte mais aberto (Jason + galpão),
   título em cima sobre fundo desfocado. A do longo também passou pela ampliação.
+- (13/12) Voz e monetização: ElevenLabs grátis **não** permite uso comercial; CapCut diz que a voz dele pode
+  ser monetizada (só vozes sem Pro, sem vozes de famosos). ★ Correção: os documentários do FIRE & GRACE (Elias,
+  Apóstolos) usam a voz **Antonio da Microsoft via edge-tts**, que também **não tem licença comercial** (é o
+  leitor do navegador Edge). A versão oficial da mesma voz é o Azure Speech (camada grátis mensal). Teste
+  combinado: capítulo 3 (André) com voz do CapCut. Roteiro em frases: `projetos/apostolos-capitulos/cap3-andre/ROTEIRO-CAPCUT.md`.
+  **Pendente:** o usuário gera as cenas no CapCut e manda pelo Drive; imagens em aquarela pelo Gemini.
