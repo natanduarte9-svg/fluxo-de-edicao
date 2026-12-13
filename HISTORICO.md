@@ -271,3 +271,6 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   - **Mistério do Juízo Final** (Ilha Dalton, Porta de Bronze, Quatro Cavaleiros): fora 34 mil (4x); no BR 23–70 mil, assunto **ainda em andamento** (dá série).
   - **"20 minutos de informações inúteis"**: 455 mil em 1 dia lá fora (7 mil views/hora); versões BR pequenas (1–49 mil).
   - Recomendado: mistério do Juízo Final (longo + Shorts, em episódios). Reserva: detalhes inúteis. Depende da gameplay do usuário.
+- (13/12) ★ Usuário escolheu **Mistério do Juízo Final**. Ele vai gravar a gameplay (Ilha Dalton, Porta de Bronze,
+  símbolos dos Quatro Cavaleiros) e mandar pelo Drive. **Pendente:** receber a gravação → roteiro (conferir fatos),
+  voz Suno, longo + 2–3 Shorts, capa e título "Ninguém entendeu o mistério do fim do mundo do GTA 6".
