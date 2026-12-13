@@ -320,4 +320,10 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - ⚠️ Disco encheu no meio do render (quadros não gravados em silêncio). Apagados quadros de vídeos já entregues
   (apostolos, apostolos2, gta-juizo/longo_bruto) e refeitos só os quadros faltantes. **Lição:** conferir `df -h`
   antes de render longo e checar se todos os quadros abrem antes de montar o vídeo.
+- **Correção "picotado" (pedido do usuário):** a 1ª versão cortava frases no meio da palavra (tempos do whisper
+  imprecisos) e colava uma frase na outra. `voz_capcut.py` v2: corta **só em silêncio real medido** (envelope abaixo
+  de −45 dB por mais de 0,1 s), lista `PED` com os trechos exatos, **pausa de 0,4–0,7 s entre frases** e +0,4 s no
+  fim das cenas com imagem. Vídeo foi de 2:16 para 2:25 (capítulos do PUBLICACAO atualizados).
+- ⚠️ O 1º render da v2 falhou sem aviso (render.py lia o roteiro com o marcador antigo) e o script entregou os
+  vídeos velhos. **Lição:** depois de render, conferir a **duração** do vídeo entregue contra a linha do tempo.
 - **Pendente:** capítulo 4 (Tomé); o usuário publica o cap. 3.

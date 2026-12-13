@@ -296,7 +296,7 @@ def cena(t, c):
 
 # ---------- legenda (serifa itálica sobre o papel; a palavra falada escurece) ----------
 SRC = open(os.path.join(L.AQUI, "voz_capcut.py")).read()   # cap. 3: roteiro está no voz_capcut.py
-VCENAS = ast.literal_eval(SRC[SRC.index("CENAS = [") + 8:SRC.index("\nx, SR = ")].strip())
+_i = SRC.index("CENAS = [") + 8; VCENAS = ast.literal_eval(SRC[_i:SRC.index("\n]\n", _i) + 2].strip())
 SEM_LEG = {c["k"] for c in L.CENAS if c["tipo"] in ("titulo", "capitulo", "frase")}
 BLOCOS = []
 for c in L.CENAS:

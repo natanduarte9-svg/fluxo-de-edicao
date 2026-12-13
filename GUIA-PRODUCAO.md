@@ -236,6 +236,7 @@ Antes de terminar: abra a página, corrija erros e garanta que a animação grav
 ## 9. Narração e legenda sincronizada (aprendido no teste de 22/11/2026)
 - **Voz grátis em português do Brasil:** Kokoro (já instalado no lemo-opuscar) tem `pm_alex`, `pm_santa` (masculinas) e `pf_dora` (feminina). Rodar `core/tts/tts.py` com `"lang": "pt-br"`. Escrever números por extenso no texto da voz ("GTA seis") e em algarismo na legenda ("GTA 6").
 - **Tempo de cada palavra:** o modelo de transcrição (Whisper) não baixa aqui (Hugging Face bloqueado). Alternativa que funcionou: achar as pausas no áudio de cada frase e distribuir as palavras pelo tamanho. Para precisão total, liberar o Hugging Face no ambiente (pelo computador) e usar o faster-whisper.
+- ★ **Voz pronta (CapCut etc.) recortada por frase:** cortar **só onde há silêncio de verdade** (medir o volume; o tempo das palavras do whisper erra ~0,2 s e corta sílabas) e deixar **0,4–0,7 s de respiro entre frases**. Frase colada na outra = vídeo "picotado" (reclamação do usuário em 13/12/2026).
 - **Mix:** voz comprimida e à frente; música **abaixada ~12 dB** enquanto há voz (ducking); efeitos nos movimentos de câmera.
 - **Legenda:** 2–3 palavras por vez, palavra falada em amarelo, faixa escura semitransparente atrás para ler sobre qualquer fundo; nunca em cima de cartão, título ou sticker.
 - **Imagens de referência:** sites de jogos são bloqueados; miniaturas do YouTube (`i.ytimg.com/vi/<id>/maxresdefault.jpg`) funcionam para testes.
