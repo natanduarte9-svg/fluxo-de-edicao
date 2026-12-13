@@ -196,3 +196,7 @@ Gravação de tela enviada pelo usuário ("precisamos melhorar nosso canal"). Re
    Não apagar nem repostar por ter poucas views no 1º dia.
 7. O plano pago e o "Editor Viral GTA 6" do vídeo **não são necessários**: já temos pesquisa (vidIQ), roteiro, voz,
    edição, capa e revisão quadro a quadro aqui.
+- ★ **Vídeo LONGO a partir de uma gameplay (13/12/2026, `projetos/gta-gangue-capitulo-final/longo.py`):** ler as legendas
+  do jogo quadro a quadro (o Whisper erra o som do jogo) para achar onde ninguém fala; narração curta só nesses buracos;
+  gancho = a fala mais forte do jogo + cartão de título; cortar menus, mapa e roda de armas; etiqueta "PARTE 0X" em cada
+  parte (vira os capítulos da descrição); sem legenda da narração em cima dos cartões; Short sai do mesmo material.

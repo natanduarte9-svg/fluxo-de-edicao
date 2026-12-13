@@ -274,3 +274,15 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - (13/12) ★ Usuário escolheu **Mistério do Juízo Final**. Ele vai gravar a gameplay (Ilha Dalton, Porta de Bronze,
   símbolos dos Quatro Cavaleiros) e mandar pelo Drive. **Pendente:** receber a gravação → roteiro (conferir fatos),
   voz Suno, longo + 2–3 Shorts, capa e título "Ninguém entendeu o mistério do fim do mundo do GTA 6".
+
+## 13/12/2026 — Jogatina Fácil: 1º vídeo LONGO + Short (invasão da gangue Capítulo Final)
+- O usuário mandou uma gameplay de 8:15 (missão em Ambrosia, não era o Mistério do Juízo Final). Pediu: longo + Short
+  com os aprendizados novos e narração natural do Will (ElevenLabs) que não atrapalhe o jogo.
+- Narração: 8 frases curtas só onde ninguém fala no jogo (legendas do jogo lidas quadro a quadro). **430 créditos do
+  ElevenLabs gastos; sobram ~63 até 19/12.** Projeto: `projetos/gta-gangue-capitulo-final/` (longo.py, NARRACAO.md, PUBLICACAO.md).
+- Longo 16:9 1080p, 6:37, −15 LUFS: gancho com a fala da gangue "Ninguém entra e ninguém sai!" + cartão de título,
+  5 partes com etiqueta, menus/mapas cortados, legenda da narração no meio, efeito sonoro nas viradas, cartão final
+  "Sniper ou invasão? Comenta aí!" com o sticker. Sem música (regra ★ do canal).
+- Short Painel 39,5 s, −14 LUFS ("ESSA GANGUE ERROU FEIO!"), reaproveita 5 falas. Miniatura "NINGUÉM SAI?" (mira do sniper).
+- Entregas: `entregas/gta-gangue/`. **Pendente:** opinião do usuário; ele publica (Short com "vídeo relacionado" = longo).
+  Mistério do Juízo Final continua esperando a gravação.
