@@ -293,3 +293,6 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   (`trilha.py`: cordas rápidas, bumbo, caixa, metais, Ré menor 128 bpm, feita no sampler do lemo-opuscar, sem direitos
   autorais), −9 dB abaixo do jogo e mais −10 dB sob a narração. Longo 5:41, −14,3 LUFS; Short 39,8 s, −14 LUFS.
   `montar.py` aceita agora a chave `"musica": [wav, dB]`.
+- (13/12) Miniaturas refeitas a pedido: **Jason segurando a sniper** no alto da caixa d'água com o galpão ao fundo
+  (quadro 35,8 s). Longo "NINGUÉM SAI?" + selo GTA 6; Short vertical "ESSA GANGUE ERROU FEIO!" + "SNIPER DE LONGE".
+  Lição: o usuário prefere o **personagem com a arma na mão** na miniatura (não só a visão da mira).
