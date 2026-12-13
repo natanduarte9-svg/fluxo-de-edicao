@@ -326,4 +326,8 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   fim das cenas com imagem. Vídeo foi de 2:16 para 2:25 (capítulos do PUBLICACAO atualizados).
 - ⚠️ O 1º render da v2 falhou sem aviso (render.py lia o roteiro com o marcador antigo) e o script entregou os
   vídeos velhos. **Lição:** depois de render, conferir a **duração** do vídeo entregue contra a linha do tempo.
+- **2º ajuste (pedido):** cartão "Capítulo 3 · André · o primeiro chamado" ficava ~3 s → +2 s (dá para ler);
+  final ainda picotava porque eu cortava em 119,16 s ("duvidou" / "e que"), onde não há silêncio → trecho inteiro.
+  **Lição:** nunca dividir a voz onde o volume não cai; se o CapCut emendou, deixar emendado. Cartão com texto
+  para ler: no mínimo ~4 s de tela parada. Vídeo: 2:26.
 - **Pendente:** capítulo 4 (Tomé); o usuário publica o cap. 3.

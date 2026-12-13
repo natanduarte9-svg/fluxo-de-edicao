@@ -11,7 +11,7 @@ DEF = {
  1: ("img", "1", "bloom", 1.4),
  2: ("cruz", None, "wipe", 1.4),
  3: ("titulo", None, "bloom", 1.0),
- 4: ("capitulo", None, "page", 1.4),
+ 4: ("capitulo", None, "page", 3.4),   # +2 s: dá tempo de ler "o primeiro chamado"
  5: ("img", "2", "wipe", 1.2),
  6: ("img", "1", "wipe", 1.3),
  7: ("img", "2", "wipe", 1.2),

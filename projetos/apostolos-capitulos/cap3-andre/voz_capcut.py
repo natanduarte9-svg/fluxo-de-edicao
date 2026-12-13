@@ -1,7 +1,7 @@
 """Voz do CapCut (um áudio só, gerado pelo usuário) → uma faixa por cena, no ritmo do documentário.
 v2 (13/12, pedido do usuário: "ficou picotado, tem que ter espaçamento de uma frase a outra"):
 - o áudio é dividido SÓ nos silêncios reais (envelope < −45 dB por mais de 0,1 s) — nunca no meio de palavra;
-  os dois lugares em que o CapCut emendou frases sem pausa foram medidos à mão (28,22/28,46 e 119,16);
+  o lugar em que o CapCut emendou frases sem pausa foi medido à mão (28,22/28,46); 119,16 não é cortado (v3);
 - entre uma frase e outra entra um respiro (PAUSA) — a pausa original curtinha do CapCut é trocada por ela;
 - cada pedaço ganha fade curto (20 ms) e 60 ms de "cauda" para o fim da palavra não ser cortado.
 Mapa dos pedaços (início, fim) conferido com transcrição de cada pedaço (faster-whisper).
@@ -29,7 +29,7 @@ CENAS = [
  [("E, por dois dias, lá de cima, ele continuou pregando a quem passava.", 0), ("Séculos depois, essa cruz passou a ser pintada em forma de xis:", 0.7),
   ("a cruz de Santo André.", 0.4), ("Até hoje, ela está na bandeira da Escócia.", 0.6)],
  [("O homem que vivia levando os outros até Jesus...", 0), ("terminou a vida fazendo o mesmo, do alto de uma cruz.", 0.5)],
- [("No próximo capítulo:", 0), ("o discípulo que duvidou...", 0.4), ("e que, segundo a tradição, morreu atravessado por uma lança, na Índia.", 0.55)],
+ [("No próximo capítulo:", 0), ("o discípulo que duvidou... e que, segundo a tradição, morreu atravessado por uma lança, na Índia.", 0.45)],
 ]
 # pedaços de áudio de cada frase: lista de (início, fim) no arquivo do CapCut, na mesma ordem das frases acima.
 # Dentro de uma frase, os pedaços são juntados com a pausa natural (no mínimo MIN_VIRG, nas vírgulas).
@@ -48,7 +48,7 @@ PED = [
  [[(82.33, 85.59)], [(85.92, 88.67)], [(88.98, 90.21)], [(90.63, 91.74), (92.19, 94.08)]],
  [[(94.33, 98.89)], [(99.03, 103.56)], [(103.68, 105.48)], [(106.19, 107.12), (107.27, 109.07)]],
  [[(109.38, 112.56)], [(112.67, 116.23)]],
- [[(116.50, 117.88)], [(117.99, 119.16)], [(119.16, 124.22)]],
+ [[(116.50, 117.88)], [(117.99, 124.22)]],   # v3: sem corte em 119,16 (ali não há silêncio → picotava)
 ]
 MIN_VIRG = 0.28   # pausa mínima dentro da frase (vírgula), em s
 CAUDA = 0.06      # folga no fim de cada pedaço para não comer o fim da palavra
