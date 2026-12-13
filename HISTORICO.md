@@ -248,3 +248,13 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   e **versão 9:16**. Feito: `render_v.py` (página em pé, prancha com a ilustração, legenda em 2 linhas em y≈1400).
   Entregues 16:9 e 9:16 em `entregas/apostolos/`. Regras anotadas no manifesto FIRE & GRACE.
 - (12/12) Aprovado: "Ficou exatamente conforme eu queria". Feitas miniaturas (longo e Short, padrão do canal: cursiva + TIAGO? amarelo + selo OS 12 APÓSTOLOS · CAP. 1) e PUBLICACAO.md (modelo de SEO). O usuário publica manualmente. Próximo: Capítulo 2 (Pedro).
+
+## 13/12/2026 — Os 12 Apóstolos, Capítulo 2 (Pedro)
+- Créditos do vidIQ acabaram (5 até 27/12): o usuário **gerou as 8 ilustrações no app Gemini** com os prompts de
+  `cap2-pedro/PROMPTS-GEMINI.md` + a imagem de referência de estilo. **Nenhum crédito gasto.**
+- Código agora é por capítulo: `cap2-pedro/cap.py` guarda tudo o que muda (cenas, câmeras, notas, efeitos, música);
+  linha/render/render_v/musica/mix leem dele. Para o próximo capítulo: copiar a pasta e trocar só `voz.py` e `cap.py`.
+- Entregue: 16:9 e 9:16, 2:18, −14,7 LUFS, sem quadros pretos (só o fim), miniaturas e `PUBLICACAO.md`
+  em `entregas/apostolos/`. Pasta de trabalho: `/home/user/apostolos2`.
+- **Pendente:** opinião do usuário sobre o Cap. 2; Capítulo 3 (André, cruz em X) — imagens de novo pelo Gemini
+  ou esperar o vidIQ renovar em 27/12.
