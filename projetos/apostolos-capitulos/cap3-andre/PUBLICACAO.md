@@ -1,6 +1,6 @@
 # Publicação — Os 12 Apóstolos, Cap. 3 (André)
 
-## VÍDEO LONGO (16:9, 2:16)
+## VÍDEO LONGO (16:9, 2:25)
 TÍTULO:
 COMO TERMINOU A VIDA DE CADA APÓSTOLO 🔥 Cap. 3: André
 
@@ -13,13 +13,13 @@ Neste terceiro capítulo: André, o irmão de Pedro. O discípulo de João Batis
 
 📖 Capítulos
 0:00 Abertura
-0:14 Capítulo 3 – André
-0:25 "Achamos o Messias!"
-0:50 Cinco pães e dois peixes
-1:07 Até a Grécia
-1:25 Patras: preso com cordas
-1:37 A cruz de Santo André
-2:02 Próximo capítulo
+0:16 Capítulo 3 – André
+0:38 "Achamos o Messias!"
+0:55 Cinco pães e dois peixes
+1:21 Até a Grécia
+1:32 Patras: preso com cordas
+1:45 A cruz de Santo André
+2:11 Próximo capítulo
 
 📜 Referências: Mateus 4:18 · João 1:35-42 · João 6:8-9 · João 12:20-22 · Eusébio, História Eclesiástica 3.1 · Atos de André (texto antigo, séc. II) · cruz em X: tradição medieval
 

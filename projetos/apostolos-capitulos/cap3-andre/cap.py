@@ -8,20 +8,20 @@ MARCADOR = "CAPÍTULO 3 · ANDRÉ"
 IMGDIR = "img3"
 # k: (tipo, imagem, transição de entrada, pós)
 DEF = {
- 1: ("img", "1", "bloom", 0.6),
- 2: ("cruz", None, "wipe", 1.0),
+ 1: ("img", "1", "bloom", 1.4),
+ 2: ("cruz", None, "wipe", 1.4),
  3: ("titulo", None, "bloom", 1.0),
  4: ("capitulo", None, "page", 1.4),
- 5: ("img", "2", "wipe", 0.8),
- 6: ("img", "1", "wipe", 0.9),
- 7: ("img", "2", "wipe", 0.8),
- 8: ("img", "3", "wipe", 0.9),
- 9: ("img", "4", "wipe", 1.0),
- 10: ("img", "5", "wipe", 0.9),
- 11: ("img", "6", "wipe", 0.9),
- 12: ("img", "7", "wipe", 1.1),
- 13: ("img", "8", "wipe", 1.2),
- 14: ("frase", None, "mist", 2.2),
+ 5: ("img", "2", "wipe", 1.2),
+ 6: ("img", "1", "wipe", 1.3),
+ 7: ("img", "2", "wipe", 1.2),
+ 8: ("img", "3", "wipe", 1.3),
+ 9: ("img", "4", "wipe", 1.4),
+ 10: ("img", "5", "wipe", 1.3),
+ 11: ("img", "6", "wipe", 1.3),
+ 12: ("img", "7", "wipe", 1.5),
+ 13: ("img", "8", "wipe", 1.6),
+ 14: ("frase", None, "mist", 2.6),
  15: ("cruz2", None, "page", 4.2),
 }
 K_TITULO, K_CAP = 3, 4
