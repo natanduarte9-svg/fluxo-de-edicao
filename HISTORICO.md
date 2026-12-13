@@ -266,3 +266,8 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - O usuário mandou pelo Drive a gravação de tela (3:48) de um documentário sobre um canal de GTA 6 feito com Claude.
   Lições no `manifestos/gta.md` (última seção). Canal hoje: 17 inscritos, 15,5 mil views, 65 vídeos (vidIQ, grátis).
 - **Pendente:** o usuário escolher o próximo passo (proposta: 1º vídeo "explicado" longo + Shorts, tema por outlier de fora).
+- (13/12) Pesquisa de tema (vidIQ outliers, **5 créditos gastos → 0 até 27/12**) + checagem grátis no YouTube BR:
+  - "Finais explicados" e "easter eggs": **lotados no Brasil** (até 880 mil e 2 mi, inclusive títulos traduzidos de canais gringos).
+  - **Mistério do Juízo Final** (Ilha Dalton, Porta de Bronze, Quatro Cavaleiros): fora 34 mil (4x); no BR 23–70 mil, assunto **ainda em andamento** (dá série).
+  - **"20 minutos de informações inúteis"**: 455 mil em 1 dia lá fora (7 mil views/hora); versões BR pequenas (1–49 mil).
+  - Recomendado: mistério do Juízo Final (longo + Shorts, em episódios). Reserva: detalhes inúteis. Depende da gameplay do usuário.
