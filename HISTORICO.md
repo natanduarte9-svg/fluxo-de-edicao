@@ -305,3 +305,19 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   leitor do navegador Edge). A versão oficial da mesma voz é o Azure Speech (camada grátis mensal). Teste
   combinado: capítulo 3 (André) com voz do CapCut. Roteiro em frases: `projetos/apostolos-capitulos/cap3-andre/ROTEIRO-CAPCUT.md`.
   **Pendente:** o usuário gera as cenas no CapCut e manda pelo Drive; imagens em aquarela pelo Gemini.
+
+## 13/12/2026 — FIRE & GRACE: Apóstolos, capítulo 3 (André) entregue
+- **1º vídeo com voz do CapCut** (licença comercial, segundo o CapCut): o usuário mandou um vídeo com as 15 cenas;
+  `cap3-andre/voz_capcut.py` usa só o áudio, alinha o roteiro com a transcrição (faster-whisper), corta cada frase
+  no silêncio e põe as pausas dramáticas. Cena 4 ("Capítulo três. André.") precisou de tempos medidos à mão.
+  Conferido: a transcrição de cada cena bate com o roteiro, e a voz se entende sob a trilha.
+- 8 imagens do Gemini (geradas pelo usuário; vieram fora de ordem → reordenadas em `$W/img3`).
+- **Trilha nova, mais envolvente (pedido):** pulso de cordas curtas + tambores graves nas cenas de tensão, subida
+  com rufo antes de Patras, batida no clímax e final calmo só com piano/cordas suaves (cap.PULSO/TAMBOR/CALMA).
+- Pintura em código nova: **lança** (gancho do cap. 4, Tomé). Miniaturas com a imagem ampliada 4x por IA.
+- Entregas: `entregas/apostolos/APÓSTOLOS cap3 ANDRÉ - 16x9 / 9x16 (+ leve)`, miniaturas, `PUBLICACAO cap3 André.md`.
+  2:16, −14 LUFS.
+- ⚠️ Disco encheu no meio do render (quadros não gravados em silêncio). Apagados quadros de vídeos já entregues
+  (apostolos, apostolos2, gta-juizo/longo_bruto) e refeitos só os quadros faltantes. **Lição:** conferir `df -h`
+  antes de render longo e checar se todos os quadros abrem antes de montar o vídeo.
+- **Pendente:** capítulo 4 (Tomé); o usuário publica o cap. 3.
