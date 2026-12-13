@@ -22,15 +22,14 @@ EDL = [("seg", 208.4, 211.4, None),
        ("card", "titulo", 3.4),
        ("seg", 3.0, 33.0, ("01", "O SNIPER")), ("seg", 40.0, 60.0, None), ("seg", 72.0, 99.5, None),
        ("seg", 100.0, 108.0, None),
-       ("seg", 135.5, 207.0, ("02", "A INVASÃO")),
-       ("seg", 207.0, 236.5, ("03", "O GALPÃO")), ("seg", 240.5, 248.5, None), ("seg", 253.5, 310.5, None),
-       ("seg", 319.5, 368.0, ("04", "A MERCADORIA")),
-       ("seg", 368.0, 456.0, ("05", "A FUGA")),
+       ("seg", 192.0, 236.5, ("02", "A INVASÃO")), ("seg", 240.5, 248.5, None), ("seg", 253.5, 310.5, None),
+       ("seg", 319.5, 368.0, ("03", "A MERCADORIA")),
+       ("seg", 368.0, 456.0, ("04", "A FUGA")),
        ("card", "fim", 6.0)]
 # narração: (fala, ("src", t_gameplay) ou ("card", nome, atraso))
-NARR = [("1", ("card", "titulo", 0.3)), ("2", ("src", 5.8)), ("3", ("src", 44.0)), ("4", ("src", 136.3)),
+NARR = [("1", ("card", "titulo", 0.3)), ("2", ("src", 5.8)), ("3", ("src", 44.0)), ("4b", ("src", 192.3)),
         ("5", ("src", 214.3)), ("6", ("src", 342.0)), ("7", ("src", 368.6)), ("8", ("card", "fim", 0.6))]
-CHAVE = {"gangue", "jason", "lucia.", "lucia?", "longe,", "caixa", "d'água.", "motoqueiros", "tiro.", "mato,", "trilhos.",
+CHAVE = {"gangue", "jason", "lucia.", "lucia?", "longe,", "caixa", "d'água.", "motoqueiros", "tiro.", "telhado", "atirando.",
          "escuro,", "motoqueiro", "segurança.", "polícia", "sniper", "comenta"}
 
 # ---------- linha do tempo ----------
@@ -69,6 +68,17 @@ def rms(x): return np.sqrt((x ** 2).mean() + 1e-12)
 voz = voz / max(rms(voz[mask > 0.5]), 1e-6) * 0.12
 game = game / max(rms(game[: int(DUR * SR)]), 1e-6) * 0.12 * 10 ** (-3 / 20)
 out = voz + game * (1 - sm * (1 - 10 ** (-13 / 20)))[:, None]
+# trilha de ação original (trilha.py): nível por parte, batida forte no título
+lab_t = [it["t0"] for it in items if it["lab"]] + [card_t("fim")]
+SECS = [(0, card_t("titulo"), 2), (card_t("titulo") + 1.2, lab_t[1], 2), (lab_t[1], lab_t[2], 3),
+        (lab_t[2], lab_t[3], 2), (lab_t[3], lab_t[4], 3)]
+mus_p = f"{W_}/trilha_longo.wav"
+if not os.path.exists(mus_p):
+    subprocess.check_call([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "trilha.py"), mus_p,
+                           str(DUR), ",".join(f"{a:.3f}:{b:.3f}:{n}" for a, b, n in SECS), f"{card_t('titulo') + 0.05:.3f},{card_t('fim') + 0.1:.3f}"])
+mus = load(mus_p)[:L]; mus = np.pad(mus, ((0, L - len(mus)), (0, 0)))
+mus = mus / max(rms(mus[: int(DUR * SR)]), 1e-6) * 0.12 * 10 ** (-9 / 20)
+out += mus * (1 - sm * (1 - 10 ** (-10 / 20)))[:, None]
 def put(sig, t, gain):
     s = np.interp(np.arange(int(len(sig) * SR / X.SR)) * X.SR / SR, np.arange(len(sig)), sig) * gain
     p = int(t * SR); out[p:p + len(s)] += s[:L - p, None] if s.ndim == 1 else s[:L - p]

@@ -64,6 +64,10 @@ def rms(x): return np.sqrt((x ** 2).mean() + 1e-12)
 voz = voz / max(rms(voz[mask > 0.5]), 1e-6) * 0.12
 game = game / max(rms(game), 1e-6) * 0.12 * 10 ** (-3 / 20)
 out = voz + game * (1 - sm * (1 - 10 ** (-13 / 20)))[:, None]
+if "musica" in SPEC:   # 13/12/2026: trilha opcional [wav, dB em relação ao jogo]; abaixa mais 10 dB sob a voz
+    mus = load(SPEC["musica"][0])[:L]; mus = np.pad(mus, ((0, L - len(mus)), (0, 0)))
+    mus = mus / max(rms(mus), 1e-6) * 0.12 * 10 ** (SPEC["musica"][1] / 20)
+    out += mus * (1 - sm * (1 - 10 ** (-10 / 20)))[:, None]
 for t, _ in SPEC.get("numeros", []):        # impacto grave + whoosh curto na entrada do número
     th = X.norm(X.thump(1.0, 55), 0.55); wh = X.norm(X.whoosh(0.32), 0.22)
     s0 = int((t - 0.18) * SR); w0 = np.interp(np.arange(int(len(wh) * SR / X.SR)) * X.SR / SR, np.arange(len(wh)), wh)
