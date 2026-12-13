@@ -165,8 +165,9 @@ for idx, it in enumerate(items):
             out_fr = buf.pop(0); tc = fi / FPS
             for a_, b_, ov in labs:
                 if a_ <= tc < b_: al = min(1, (tc - a_) / 0.25, (b_ - tc) / 0.3); blend(out_fr, ov, 30 - int(40 * (1 - min(1, (tc - a_) / 0.25))), 120, al)
+            em_card = any(c["kind"] == "card" and c["t0"] <= tc < c["t0"] + c["dur"] for c in items)   # nos cartões o texto grande já fala por si
             for a_, b_, ov in caps:
-                if a_ <= tc < b_: blend(out_fr, ov, 0, 740, min(1, (tc - a_) / 0.08, (b_ - tc) / 0.08))
+                if a_ <= tc < b_ and not em_card: blend(out_fr, ov, 0, 740, min(1, (tc - a_) / 0.08, (b_ - tc) / 0.08))
             for t_s, onde in STK_T:
                 k_ = int((tc - t_s) * FPS)
                 if 0 <= k_ < len(STK):
