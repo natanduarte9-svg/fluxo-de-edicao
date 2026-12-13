@@ -296,3 +296,6 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - (13/12) Miniaturas refeitas a pedido: **Jason segurando a sniper** no alto da caixa d'água com o galpão ao fundo
   (quadro 35,8 s). Longo "NINGUÉM SAI?" + selo GTA 6; Short vertical "ESSA GANGUE ERROU FEIO!" + "SNIPER DE LONGE".
   Lição: o usuário prefere o **personagem com a arma na mão** na miniatura (não só a visão da mira).
+- (13/12) Miniatura do Short reclamada ("qualidade não ficou boa": recorte 380 px ampliado 2,8x). Refeita com
+  **ampliação 4x por IA (Real-ESRGAN ONNX, grátis, `ferramentas/ampliar/`)** e recorte mais aberto (Jason + galpão),
+  título em cima sobre fundo desfocado. A do longo também passou pela ampliação.
