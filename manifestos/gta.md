@@ -181,3 +181,18 @@ em 90 dias (ou 4.000 h de longos). Gameplay própria + narração e edição = c
   1 take): narrador brasileiro enérgico. O Will ficou "tranquilo demais" para ação. Download do áudio liberado em
   `.claude/settings.json` (curl só para elevenlabsusercontent.com); os tempos das palavras vêm na própria resposta do ElevenLabs.
 - ★ Narração ElevenLabs: **gerar cada frase separada e colocar inteira** (nunca recortar uma gravação longa em pedaços — fica com cortes e sem naturalidade). Modelo eleven_v3 com tag `[excited]`. (06/12/2026)
+
+## ★ Referência (13/12/2026): documentário "canal dark de GTA 6 feito com Claude" (Gabriel Dias, Ilha dos Criadores)
+Gravação de tela enviada pelo usuário ("precisamos melhorar nosso canal"). Resultado mostrado: 1º Short 370 mil,
+1º longo 64 mil, 437 mil views em 48 h, requisitos de monetização em ~3 dias. **O que aprender (sem copiar):**
+1. **Tema vem de "outlier" lá fora:** achar o vídeo em inglês que explodiu (ex.: "GTA 6 ending explained", 185 mil
+   em 8 h) e que **ninguém fez no Brasil ainda** → fazer a versão explicada em português, **rápido**, enquanto o assunto está quente.
+2. **Conteúdo de história/explicação**, não só gameplay: "o final explicado", "ninguém entendeu essa cena".
+3. **Longo + Short do mesmo tema, juntos.** Só Short não bate as 4.000 horas; o longo dá as horas, o Short traz gente.
+4. **Título de curiosidade com palavras simples** e a **mesma frase na capa**: "Ninguém entendeu o final de GTA 6".
+5. **Checklist do editor** (a nota foi de 4 para 9 em 8 versões): tem trilha? tem efeito sonoro? **legenda no meio, não lá embaixo?**
+   as cenas cortam **no fim da frase**, não no meio? Não parece "vídeo de IA genérico"?
+6. **Primeiras horas lentas são normais:** o YouTube testa com ~500 pessoas; se a retenção for boa, solta para mais.
+   Não apagar nem repostar por ter poucas views no 1º dia.
+7. O plano pago e o "Editor Viral GTA 6" do vídeo **não são necessários**: já temos pesquisa (vidIQ), roteiro, voz,
+   edição, capa e revisão quadro a quadro aqui.

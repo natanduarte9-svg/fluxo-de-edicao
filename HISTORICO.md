@@ -261,3 +261,8 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - (13/12) Pedido: **música de fundo ainda mais alta** → trilha a ~80% da voz (−2 dB na fala, +4 dB nos intervalos),
   só o som foi trocado (vídeo copiado). Regra atualizada no manifesto. Passei títulos, tags, hashtags e o passo a passo
   do comentário fixado.
+
+## 13/12/2026 — Jogatina Fácil: análise da referência "canal dark de GTA 6"
+- O usuário mandou pelo Drive a gravação de tela (3:48) de um documentário sobre um canal de GTA 6 feito com Claude.
+  Lições no `manifestos/gta.md` (última seção). Canal hoje: 17 inscritos, 15,5 mil views, 65 vídeos (vidIQ, grátis).
+- **Pendente:** o usuário escolher o próximo passo (proposta: 1º vídeo "explicado" longo + Shorts, tema por outlier de fora).
