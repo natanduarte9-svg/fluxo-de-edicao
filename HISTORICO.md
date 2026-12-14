@@ -336,4 +336,6 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - **14/12 — Automação do Gemini testada:** o usuário salvou a chave da API (nível gratuito) nos Segredos de rede,
   pelo navegador do celular (passo a passo funcionou). A chave funciona, mas **todos os modelos de imagem têm cota
   grátis 0** (erro 429). Nada gasto. Imagens seguem no app do Gemini. Ver `ferramentas/gemini/LEIA.md`.
-- **Pendente:** o usuário publica o cap. 3; gera voz (CapCut) e 8 imagens (Gemini) do Tomé e manda pelo Drive.
+- **14/12 — Tomé:** 8 imagens do Gemini recebidas (Tome1–8, já em ordem, ótimas) → `/home/user/tome/img4/`.
+  Prompt da trilha no Suno em `cap4-tome/PROMPT-SUNO.md`. CapCut aceita só 500 caracteres → voz em 4 partes.
+- **Pendente:** o usuário publica o cap. 3; manda a voz do Tomé (4 partes) e, se quiser, a música do Suno.

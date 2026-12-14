@@ -1,5 +1,7 @@
 # Capítulo 4 — Tomé (roteiro para gerar a voz no CapCut)
 
+**⚠️ O CapCut só aceita 500 caracteres por vez** → o usuário gera 4 partes (Tome-voz1…4), cortadas no fim de cena.
+
 **Como gerar:** mesma voz do André (masculina, grave, calma, sem símbolo de Pro), velocidade normal.
 Pode colar tudo de uma vez e exportar um áudio só: eu separo as frases e ponho os respiros.
 As reticências (…) pedem uma pausa curta.
