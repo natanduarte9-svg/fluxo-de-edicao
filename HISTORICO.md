@@ -338,4 +338,5 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   grátis 0** (erro 429). Nada gasto. Imagens seguem no app do Gemini. Ver `ferramentas/gemini/LEIA.md`.
 - **14/12 — Tomé:** 8 imagens do Gemini recebidas (Tome1–8, já em ordem, ótimas) → `/home/user/tome/img4/`.
   Prompt da trilha no Suno em `cap4-tome/PROMPT-SUNO.md`. CapCut aceita só 500 caracteres → voz em 4 partes.
-- **Pendente:** o usuário publica o cap. 3; manda a voz do Tomé (4 partes) e, se quiser, a música do Suno.
+- Trilha do Tomé: **a minha** (decisão do usuário: "envolvente, que chame a atenção"), no modelo da do André.
+- **Pendente:** o usuário publica o cap. 3; manda a voz do Tomé (4 partes).
