@@ -31,7 +31,7 @@ z = 1.4; Z = base.resize((int(1920 * z), int(1080 * z)), Image.LANCZOS)
 L = Z.crop((0, 250, 1920, 1330)); L = escurecer(L, (0, 520, 1100, 1080), 0.8)
 bloco(L, 560, 600, 0.74).save(f"{OUT}/miniatura LONGO - Apóstolos cap4 Tomé.jpg", quality=92)
 # Short: recorte vertical no Tomé
-cw = int(BH * 9 / 16); x0 = int(BW * 0.50 - cw / 2)
+cw = int(BH * 9 / 16); x0 = int(BW * 0.43 - cw / 2)
 S = base.crop((x0, 0, x0 + cw, BH)).resize((1080, 1920), Image.LANCZOS); S = escurecer(S, (0, 1250, 1080, 1920), 0.7)
 bloco(S, 540, 1290, 0.62).save(f"{OUT}/miniatura SHORT - Apóstolos cap4 Tomé.jpg", quality=92)
 print("ok")
