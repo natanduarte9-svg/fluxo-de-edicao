@@ -339,4 +339,11 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - **14/12 — Tomé:** 8 imagens do Gemini recebidas (Tome1–8, já em ordem, ótimas) → `/home/user/tome/img4/`.
   Prompt da trilha no Suno em `cap4-tome/PROMPT-SUNO.md`. CapCut aceita só 500 caracteres → voz em 4 partes.
 - Trilha do Tomé: **a minha** (decisão do usuário: "envolvente, que chame a atenção"), no modelo da do André.
-- **Pendente:** o usuário publica o cap. 3; manda a voz do Tomé (4 partes).
+- **14/12 — Cap. 4 (Tomé) entregue:** voz do CapCut (um arquivo, 1:58) cortada em 16 cenas só nos silêncios
+  (conferido com transcrição cena a cena); o "Ele" do começo ficou mais lento e +3 dB (pedido: "não ficou claro").
+  Cena nova separada para a igreja (imagem 8). Trilha original em ré menor com **parte indiana** (flauta, dan tranh,
+  tambores de mão, sinos) nas cenas da Índia e clímax em "Meu Senhor e meu Deus!". Gancho do cap. 5 (Bartolomeu) com
+  a **faca** pintada em código, fincada no monte. 2:15, −14 LUFS, sem quadros pretos. Miniaturas com a imagem 7 ampliada.
+  Entregas: `entregas/apostolos/APÓSTOLOS cap4 TOMÉ - 16x9 / 9x16 (+ leve)`, miniaturas, `PUBLICACAO cap4 Tomé.md`.
+- ⚠️ O computador da nuvem reiniciou no fim do render: os quadros ficaram salvos em disco; bastou rodar o final.sh.
+- **Pendente:** o usuário publica os caps. 3 e 4; próximo: cap. 5 (Bartolomeu) — roteiro e prompts quando pedir.
