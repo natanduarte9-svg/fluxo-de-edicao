@@ -23,15 +23,16 @@ def bloco(img, cx, y0, esc):
     m = Image.new("L", img.size, 0); tudo(ImageDraw.Draw(m), True)
     img.paste((0, 0, 0), (0, 0), m.filter(ImageFilter.GaussianBlur(int(22 * esc))).point(lambda v: v * 0.75))
     tudo(ImageDraw.Draw(img)); return img
-base = Image.open("/home/user/apostolos4/img4/7_x4.png").convert("RGB")
+import os
+# versão 2 (14/12): imagem nova do usuário (Tome7b) — Tomé orando e o soldado indiano erguendo a lança
+base = Image.open("/home/user/apostolos4/img4/7b_x4.png").convert("RGB")
 base = ImageEnhance.Contrast(base).enhance(1.12); base = ImageEnhance.Color(base).enhance(1.1)
 BW, BH = base.size
-# longo: imagem aproximada 1,4x com Tomé à direita do centro e os soldados na borda; texto à esquerda, embaixo
-z = 1.4; Z = base.resize((int(1920 * z), int(1080 * z)), Image.LANCZOS)
-L = Z.crop((0, 250, 1920, 1330)); L = escurecer(L, (0, 520, 1100, 1080), 0.8)
-bloco(L, 560, 600, 0.74).save(f"{OUT}/miniatura LONGO - Apóstolos cap4 Tomé.jpg", quality=92)
-# Short: recorte vertical no Tomé
-cw = int(BH * 9 / 16); x0 = int(BW * 0.43 - cw / 2)
+# longo: imagem inteira (Tomé à esquerda, soldado no centro); texto embaixo à direita, sobre o mar e as pedras
+L = base.resize((1920, 1080), Image.LANCZOS); L = escurecer(L, (900, 560, 1920, 1080), 0.8)
+bloco(L, 1420, 600, 0.72).save(f"{OUT}/miniatura LONGO - Apóstolos cap4 Tomé.jpg", quality=92)
+# Short: recorte vertical com Tomé e o soldado
+cw = int(BH * 9 / 16); x0 = int(BW * 0.50 - cw / 2)
 S = base.crop((x0, 0, x0 + cw, BH)).resize((1080, 1920), Image.LANCZOS); S = escurecer(S, (0, 1250, 1080, 1920), 0.7)
 bloco(S, 540, 1290, 0.62).save(f"{OUT}/miniatura SHORT - Apóstolos cap4 Tomé.jpg", quality=92)
 print("ok")

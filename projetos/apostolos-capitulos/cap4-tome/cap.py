@@ -1,7 +1,7 @@
 """Configuração do capítulo: tudo o que muda de um capítulo para outro. render.py, render_v.py e linha.py leem daqui.
 Capítulo 4 — Tomé. Imagens (geradas pelo usuário no Gemini) em $W/img4/1.jpg … 8.jpg, na ordem da história:
 1 estrada para a Judeia · 2 última ceia · 3 Tomé de braços cruzados (dúvida) · 4 de joelhos diante de Jesus
-5 navio chegando à Índia · 6 ensinando na aldeia · 7 orando no monte, soldado com lança · 8 cruz de pedra ao amanhecer.
+5 navio chegando à Índia · 6 ensinando na aldeia · 7 orando no monte e o soldado indiano erguendo a lança atrás dele (Tome7b, pedido do usuário) · 8 cruz de pedra ao amanhecer.
 Voz: CapCut (um áudio só) cortada em 16 cenas por voz_capcut.py (só nos silêncios, com respiro entre frases)."""
 N = 4; ROMANO = "IV"; NOME = "Tomé"; SUB = "ver para crer"
 MARCADOR = "CAPÍTULO 4 · TOMÉ"
@@ -39,7 +39,7 @@ CAM = {1: ((1.05, .50, .50), (1.32, .58, .42)),     # aproxima do Tomé de braç
        10: ((1.30, .62, .55), (1.06, .50, .50)),
        11: ((1.25, .24, .45), (1.05, .58, .50)),    # de Tomé no barco até a terra nova
        12: ((1.03, .50, .50), (1.22, .44, .50)),
-       13: ((1.05, .56, .50), (1.28, .47, .50)),    # fecha em Tomé orando
+       13: ((1.24, .36, .52), (1.20, .58, .40)),    # de Tomé orando até o soldado com a lança erguida
        14: ((1.28, .32, .50), (1.03, .50, .50))}    # da cruz de pedra até o amanhecer
 CAMV = {1: ((1.00, .55, .50), (1.10, .58, .45)),
         5: ((1.00, .45, .52), (1.08, .30, .55)),
@@ -50,7 +50,7 @@ CAMV = {1: ((1.00, .55, .50), (1.10, .58, .45)),
         10: ((1.10, .62, .52), (1.00, .52, .50)),
         11: ((1.08, .22, .45), (1.00, .55, .50)),
         12: ((1.00, .45, .50), (1.10, .42, .50)),
-        13: ((1.00, .55, .50), (1.12, .47, .50)),
+        13: ((1.05, .36, .52), (1.05, .62, .40)),
         14: ((1.10, .32, .50), (1.00, .45, .50))}
 # efeitos: k: (tipo, (cena, palavra))   tipos: fogo, raio, luz (dourada cresce), escurece
 FX = {9: ("luz", (9, "meu")), 13: ("escurece", (13, "atravessado")), 14: ("luz", (14, "igreja"))}
