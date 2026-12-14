@@ -239,6 +239,7 @@ Antes de terminar: abra a página, corrija erros e garanta que a animação grav
 - ★ **Voz pronta (CapCut etc.) recortada por frase:** cortar **só onde há silêncio de verdade** (medir o volume; o tempo das palavras do whisper erra ~0,2 s e corta sílabas) e deixar **0,4–0,7 s de respiro entre frases**. Frase colada na outra = vídeo "picotado" (reclamação do usuário em 13/12/2026).
 - ★ **Texto na tela precisa de tempo para ler:** cartão de título/capítulo com subtítulo fica **no mínimo ~4–5 s** parado (o usuário reclamou de ~3 s em 14/12/2026). Se a voz da cena é curta, alongar a pausa depois dela.
 - ★ **Conferir a duração do vídeo entregue** depois de cada render (render falhou sem aviso e o vídeo antigo foi entregue em 13/12/2026).
+- ★ **Trilha: o mesmo estilo do começo ao fim** (pedido do usuário, 14/12/2026: não trocar o tipo de música no meio, ex.: parte "indiana"). Variar só a **intensidade e a emoção**: violino cantando a melodia nos momentos fortes, um **silêncio curto na trilha logo antes da frase mais forte** e a orquestra entrando com tudo nela.
 - **Mix:** voz comprimida e à frente; música **abaixada ~12 dB** enquanto há voz (ducking); efeitos nos movimentos de câmera.
 - **Legenda:** 2–3 palavras por vez, palavra falada em amarelo, faixa escura semitransparente atrás para ler sobre qualquer fundo; nunca em cima de cartão, título ou sticker.
 - **Imagens de referência:** sites de jogos são bloqueados; miniaturas do YouTube (`i.ytimg.com/vi/<id>/maxresdefault.jpg`) funcionam para testes.

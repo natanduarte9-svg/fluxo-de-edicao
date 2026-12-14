@@ -49,7 +49,7 @@ ga = np.ones(N, np.float32)
 # dois silêncios de respiro: a trilha some antes de "e saiu vivo" e antes de "A paz seja contigo"
 import cap
 for tt in [L.acha(*r) for r in cap.RESPIROS]:
-    a0 = int((tt - 0.8) * SR); a1 = int((tt + 0.1) * SR); dip = np.ones(N, np.float32); dip[a0:a1] = 0.12
+    a0 = int((tt - 0.9) * SR); a1 = int((tt - 0.12) * SR); dip = np.ones(N, np.float32); dip[a0:a1] = 0.12   # a trilha volta junto com a palavra (batida do clímax inteira)
     g = g * uniform_filter1d(dip, int(0.35 * SR))
 
 # abre espaço para a voz: durante a fala, tira um pouco da faixa 1,5–4 kHz da trilha (onde a voz é entendida)

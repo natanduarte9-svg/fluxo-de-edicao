@@ -345,5 +345,8 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   tambores de mão, sinos) nas cenas da Índia e clímax em "Meu Senhor e meu Deus!". Gancho do cap. 5 (Bartolomeu) com
   a **faca** pintada em código, fincada no monte. 2:15, −14 LUFS, sem quadros pretos. Miniaturas com a imagem 7 ampliada.
   Entregas: `entregas/apostolos/APÓSTOLOS cap4 TOMÉ - 16x9 / 9x16 (+ leve)`, miniaturas, `PUBLICACAO cap4 Tomé.md`.
+- **Ajuste pedido:** tirar a parte indiana da trilha (mesma trilha o vídeo todo) e caprichar na emoção → violino
+  cantando na Índia, no martírio e na igreja; silêncio de ~0,8 s na trilha antes de "Meu Senhor e meu Deus!" e a
+  orquestra volta com tudo na palavra. Só o áudio foi refeito (quadros reaproveitados).
 - ⚠️ O computador da nuvem reiniciou no fim do render: os quadros ficaram salvos em disco; bastou rodar o final.sh.
 - **Pendente:** o usuário publica os caps. 3 e 4; próximo: cap. 5 (Bartolomeu) — roteiro e prompts quando pedir.

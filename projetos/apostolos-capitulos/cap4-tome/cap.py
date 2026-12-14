@@ -74,18 +74,18 @@ FRASE_V = [("O homem que", 0, 2), ("precisou ver para crer", 3, 6), ("morreu lev
 FRASE_REF = "João 20:29"
 # música (musica.py) e mixagem (mix.py): mistério → tensão → íntimo → dúvida → REVELAÇÃO (cena 9) →
 # viagem à Índia (cor oriental: flauta, cítara, tambores de mão) → martírio solene → final calmo
-INT = {1: .55, 2: .70, 3: .75, 4: .50, 5: .45, 6: .62, 7: .35, 8: .50, 9: .95, 10: .70, 11: .70, 12: .62, 13: .85, 14: .45, 15: .25, 16: .15}
+INT = {1: .55, 2: .70, 3: .75, 4: .50, 5: .45, 6: .62, 7: .35, 8: .50, 9: .95, 10: .70, 11: .72, 12: .66, 13: .85, 14: .62, 15: .28, 16: .15}
 MELO = {3, 7, 10, 14, 15}
-VIOLINOS = {2, 3, 6, 9, 10, 13}
-MELO_VIOLINO = {9, 10}
+VIOLINOS = {2, 3, 6, 9, 10, 11, 12, 13, 14}
+MELO_VIOLINO = {9, 10, 12, 13, 14}   # violino cantando a melodia: revelação, Índia, martírio, a igreja
 TREMOLO = {2, 8, 13}
 SEM_VIOLA = {15, 16}
-PULSO = {1, 2, 3, 5, 6, 8, 9}
+PULSO = {1, 2, 3, 5, 6, 8, 9, 11}
 TAMBOR = {2, 3, 6, 9, 13}
 CALMA = {15, 16}
-INDIA = {11, 12}                     # flauta, cítara (dan tranh), tambores de mão e sinos
+INDIA = set()                        # pedido do usuário (14/12): SEM trocar a trilha na Índia — a mesma orquestra o vídeo todo
 SUBIDA = 9                           # rufo + cordas crescendo antes da revelação
 SELO = (K_CAP, "capítulo")
 TROVAO = (13, "atravessado")
 CLIMAX = (9, "meu")
-RESPIROS = [(8, "se"), (15, "morreu")]
+RESPIROS = [(8, "se"), (9, "meu"), (15, "morreu")]   # silêncio na trilha logo antes de "Meu Senhor e meu Deus!"
