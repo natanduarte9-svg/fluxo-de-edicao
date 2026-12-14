@@ -333,4 +333,7 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - Usuário aprovou ("Ficou muito bom"). Miniaturas e textos de publicação reenviados em blocos de copiar e colar.
 - **Cap. 4 (Tomé) começado:** `projetos/apostolos-capitulos/cap4-tome/ROTEIRO-CAPCUT.md` (15 cenas, gancho do
   cap. 5 = Bartolomeu) e `PROMPTS-GEMINI.md` (8 imagens; Tomé de túnica ocre).
+- **14/12 — Automação do Gemini testada:** o usuário salvou a chave da API (nível gratuito) nos Segredos de rede,
+  pelo navegador do celular (passo a passo funcionou). A chave funciona, mas **todos os modelos de imagem têm cota
+  grátis 0** (erro 429). Nada gasto. Imagens seguem no app do Gemini. Ver `ferramentas/gemini/LEIA.md`.
 - **Pendente:** o usuário publica o cap. 3; gera voz (CapCut) e 8 imagens (Gemini) do Tomé e manda pelo Drive.
