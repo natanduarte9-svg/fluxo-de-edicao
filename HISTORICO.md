@@ -350,3 +350,10 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
   orquestra volta com tudo na palavra. Só o áudio foi refeito (quadros reaproveitados).
 - ⚠️ O computador da nuvem reiniciou no fim do render: os quadros ficaram salvos em disco; bastou rodar o final.sh.
 - **Pendente:** o usuário publica os caps. 3 e 4; próximo: cap. 5 (Bartolomeu) — roteiro e prompts quando pedir.
+
+### 14/12 — Tomé: cena 13 com a lança e capas v2
+- O Natan gerou no Gemini a imagem nova da cena 13: Tomé ajoelhado orando e o soldado indiano com a lança levantada (`tomeprestesamorrer .jpg`). Ela foi ampliada com Real-ESRGAN x4 e trocada no `img4/7.jpg`; o original ficou guardado como `7_orig`.
+- Só a cena 13 foi renderizada de novo, no 16:9 e no 9:16. A trilha, os textos e a duração não mudaram: 2:15 (134,73 s). Nenhum quadro preto.
+- As capas (longa e Short) foram refeitas com essa imagem, que é mais dramática (`miniatura.py` v2: texto à direita no vídeo longo e recorte em 0,47 no Short).
+- Tudo foi entregue com notificação no celular. O Natan publica os capítulos 3 e 4 por conta própria.
+- Próximo passo: capítulo 5 (Bartolomeu), quando ele pedir.
