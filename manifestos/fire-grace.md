@@ -251,3 +251,14 @@ Projeto modelo: `projetos/apostolos-capitulos/teste-aquarela/` (render.py 16:9 e
 - ★ **Sempre entregar as duas versões: 16:9 e 9:16.** Na 9:16 a página fica em pé: referência no topo,
   ilustração numa prancha com bordas pintadas (câmera passeia por ela), legenda em até 2 linhas logo
   abaixo (y≈1400, fora dos botões do Shorts), cartões refeitos na vertical.
+- ★★ **Fluxo aprovado no cap. 3 (André, 13–14/12: "Ficou muito bom"):**
+  1. eu entrego o **roteiro em frases** (bloco de copiar e colar) e **8 prompts do Gemini** (um bloco por imagem,
+     anexando a referência de estilo e uma imagem do capítulo anterior para os personagens saírem iguais);
+  2. o usuário gera a **voz no CapCut** (um áudio só, mesma voz masculina grave) e as **8 imagens no Gemini** e manda pelo Drive;
+  3. eu recorto a voz **só nos silêncios reais**, com **0,4–0,7 s de respiro entre frases**; se o CapCut emendou
+     duas frases sem pausa, **deixo emendado** (cortar ali "picota");
+  4. cartão com texto para ler (capítulo, nome, subtítulo) fica **no mínimo ~4–5 s parado**;
+  5. trilha com partes intensas (pulso de cordas, tambores) e final calmo;
+  6. entrego 16:9 + 9:16 (+ versões leves), as 2 miniaturas (imagem ampliada 4x por IA) e os textos em blocos.
+- ⚠️ **Depois de todo render, conferir a duração do vídeo entregue** contra a linha do tempo: um erro no render
+  pode passar em silêncio e o script entregar o vídeo antigo (aconteceu em 13/12).
