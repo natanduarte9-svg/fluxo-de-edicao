@@ -357,3 +357,4 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - As capas (longa e Short) foram refeitas com essa imagem, que é mais dramática (`miniatura.py` v2: texto à direita no vídeo longo e recorte em 0,47 no Short).
 - Tudo foi entregue com notificação no celular. O Natan publica os capítulos 3 e 4 por conta própria.
 - Próximo passo: capítulo 5 (Bartolomeu), quando ele pedir.
+- **16/12:** o Natan pediu uma chamada final na narração ("inscreva-se, like, comente qual a próxima história"). Ela entrou como bloco 5 no roteiro do capítulo 5 e virou **regra para todos os próximos capítulos** (está em `manifestos/fire-grace.md`). Aguardando a voz e as 8 imagens do Bartolomeu.

@@ -262,3 +262,10 @@ Projeto modelo: `projetos/apostolos-capitulos/teste-aquarela/` (render.py 16:9 e
   6. entrego 16:9 + 9:16 (+ versões leves), as 2 miniaturas (imagem ampliada 4x por IA) e os textos em blocos.
 - ⚠️ **Depois de todo render, conferir a duração do vídeo entregue** contra a linha do tempo: um erro no render
   pode passar em silêncio e o script entregar o vídeo antigo (aconteceu em 13/12).
+
+## ★ Chamada final em todo capítulo (pedido do Natan, 16/12/2026)
+Todo capítulo dos apóstolos (do 5 em diante) termina, **depois do gancho do próximo capítulo**, com esta fala, sempre num bloco separado do CapCut:
+> Se você gostou deste conteúdo, inscreva-se no canal e deixe o seu like.
+> E conte aqui nos comentários: qual é a próxima história que você gostaria de ver?
+
+Na tela: botão "Inscreva-se" + like animado; a música fecha suave por baixo.
