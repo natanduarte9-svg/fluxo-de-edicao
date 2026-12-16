@@ -20,6 +20,7 @@ As reticências (…) pedem uma pausa curta. Pode exportar os 4 áudios ou um s�
 14. "Até hoje, a igreja da Armênia o honra como um dos seus fundadores." *(imagem 8)*
 15. Frase final: "O homem que duvidou de Nazaré… deu a vida pelo Nazareno."
 16. Gancho do capítulo 6 (Mateus): "No próximo capítulo: o homem que todo mundo odiava. Um cobrador de impostos… que largou tudo para seguir Jesus."
+17. Chamada final: "Se você gostou deste conteúdo, inscreva-se no canal e deixe o seu like. E conte aqui nos comentários: qual é a próxima história que você gostaria de ver?"
 
 ## Referências (para conferir e para a tela)
 - Mt 10:3 (Bartolomeu na lista dos doze, ao lado de Filipe)
@@ -67,4 +68,10 @@ Mas o irmão do rei mandou prendê-lo. E, segundo a tradição, Bartolomeu foi e
 Até hoje, a igreja da Armênia o honra como um dos seus fundadores.
 O homem que duvidou de Nazaré… deu a vida pelo Nazareno.
 No próximo capítulo: o homem que todo mundo odiava. Um cobrador de impostos… que largou tudo para seguir Jesus.
+```
+
+**Bloco 5: chamada final** (153 caracteres)
+```
+Se você gostou deste conteúdo, inscreva-se no canal e deixe o seu like.
+E conte aqui nos comentários: qual é a próxima história que você gostaria de ver?
 ```
