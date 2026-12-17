@@ -373,3 +373,11 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - **Pendente:** o Natan publica os caps. 3, 4 e 5. Próximo: cap. 6 (Mateus), com roteiro e prompts quando ele pedir.
 - **17/12 — a pergunta não soava como pergunta:** o Natan avisou que "De Nazaré pode sair alguma coisa boa?" saiu como afirmação no CapCut. Medi o tom: ele caía para 60–90 Hz no "boa". Com o Praat (`praat-parselmouth`, PSOLA), em `cap5-bartolomeu/pergunta.py`, subi o tom: "coisa" vai a ~120 Hz e "BOa" a ~190 Hz. A voz e a duração ficaram iguais, então só refiz a voz, a mixagem e o `final.sh`. Resultado: 136,17 s, −13,8 LUFS, entregue.
 - **17/12 — a mudança na pergunta foi desfeita:** o Natan achou artificial a subida de tom ("não ficou natural"), tanto a forte quanto a suave, e preferiu o **primeiro vídeo**. As entregas foram refeitas com a voz original do CapCut. Lição: subir o tom depois de gravado (PSOLA) não convence numa voz de IA. Quando a pergunta sair errada, gerar a frase de novo no CapCut.
+
+### 17/12 — Capítulo 6 (Mateus) entregue
+- **Material:** 8 imagens do Gemini (Mateus de verde, ótimas, na ordem) e a narração do CapCut (`narraçãodemateus.mp4`, 139,7 s, 6 blocos).
+- **Voz:** dividida em 17 cenas, sempre nos silêncios reais (não houve frase emendada). Conferi cada cena com transcrição e todas bateram.
+- **Pergunta dos fariseus:** a voz não sobe no fim, mas a frase é contada pelo narrador ("perguntaram… por que…"), então ficou natural e eu não mexi (lição do cap. 5).
+- **Novidade:** forma `latina` (cruz em pé) para o gancho do cap. 7 (Filipe); a espada abre o capítulo.
+- **Resultado:** 2:36 (156,03 s), −14,0 LUFS, nenhum quadro preto, folhas de contato do 16:9 e do 9:16 conferidas. Entregues o vídeo longo, o Short, as 2 capas (imagem 7 ampliada) e `PUBLICACAO cap6 Mateus.md`.
+- **Pendente:** o Natan publica os caps. 3 a 6. Próximo: cap. 7 (Filipe), com roteiro e prompts quando ele pedir.
