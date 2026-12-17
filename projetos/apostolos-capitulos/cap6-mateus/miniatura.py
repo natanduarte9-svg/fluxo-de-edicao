@@ -1,4 +1,4 @@
-"""Miniaturas do Cap. 5 (Bartolomeu) — base: ilustração 7 (Bartolomeu levado pelos soldados, o irmão do rei na sacada), ampliada 4x por IA.
+"""Miniaturas do Cap. 6 (Mateus) — base: ilustração 7 (Mateus orando no altar, o soldado entrando com a espada), ampliada 4x por IA.
 Miniaturas no padrão do Cap. 1 (Tiago): longo 1920x1080 e Short 1080x1920, no padrão do canal
 (cursiva branca + palavra grande amarela com contorno + selo vermelho). Fundo: ilustração de Tiago diante de Herodes."""
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
@@ -10,7 +10,7 @@ def escurecer(img, caixa, forca):
     m = m.filter(ImageFilter.GaussianBlur(min(img.size) // 7)); img.paste((0, 0, 0), (0, 0), m); return img
 def bloco(img, cx, y0, esc, maxw=10000):
     d = ImageDraw.Draw(img)
-    l1, l2, sel = "Como terminou a vida de", "BARTOLOMEU?", "OS 12 APÓSTOLOS · CAP. 5"
+    l1, l2, sel = "Como terminou a vida de", "MATEUS?", "OS 12 APÓSTOLOS · CAP. 6"
     t2 = 260
     while ImageDraw.Draw(img).textlength(l2, font=f("MontserratBlack.ttf", int(t2 * esc))) > maxw: t2 -= 4
     fc, ff, fp = f("KaushanScript-Regular.ttf", int(100 * esc)), f("MontserratBlack.ttf", int(t2 * esc)), f("MontserratBlack.ttf", int(52 * esc))
@@ -26,14 +26,14 @@ def bloco(img, cx, y0, esc, maxw=10000):
     img.paste((0, 0, 0), (0, 0), m.filter(ImageFilter.GaussianBlur(int(22 * esc))).point(lambda v: v * 0.75))
     tudo(ImageDraw.Draw(img)); return img
 import os
-base = Image.open("/home/user/apostolos5/img5/7_x4.png").convert("RGB")
+base = Image.open("/home/user/apostolos6/img6/7_x4.png").convert("RGB")
 base = ImageEnhance.Contrast(base).enhance(1.12); base = ImageEnhance.Color(base).enhance(1.1)
 BW, BH = base.size
-# longo: imagem inteira; texto no alto à esquerda, sobre o céu vermelho
-L = base.resize((1920, 1080), Image.LANCZOS); L = escurecer(L, (0, 0, 1150, 520), 0.8)
-bloco(L, 590, 50, 0.80, maxw=1040).save(f"{OUT}/miniatura LONGO - Apóstolos cap5 Bartolomeu.jpg", quality=92)
-# Short: recorte vertical em Bartolomeu e os soldados; texto em cima, no céu
-cw = int(BH * 9 / 16); x0 = int(BW * 0.38 - cw / 2)
-S = base.crop((x0, 0, x0 + cw, BH)).resize((1080, 1920), Image.LANCZOS); S = escurecer(S, (0, 0, 1080, 760), 0.75)
-bloco(S, 540, 150, 0.66, maxw=1000).save(f"{OUT}/miniatura SHORT - Apóstolos cap5 Bartolomeu.jpg", quality=92)
+# longo: imagem inteira; texto embaixo à direita, sobre o chão de pedra
+L = base.resize((1920, 1080), Image.LANCZOS); L = escurecer(L, (760, 560, 1920, 1080), 0.8)
+bloco(L, 1330, 610, 0.72, maxw=1000).save(f"{OUT}/miniatura LONGO - Apóstolos cap6 Mateus.jpg", quality=92)
+# Short: recorte vertical em Mateus orando; texto embaixo
+cw = int(BH * 9 / 16); x0 = int(BW * 0.42 - cw / 2)
+S = base.crop((x0, 0, x0 + cw, BH)).resize((1080, 1920), Image.LANCZOS); S = escurecer(S, (0, 1250, 1080, 1920), 0.75)
+bloco(S, 540, 1300, 0.62, maxw=1000).save(f"{OUT}/miniatura SHORT - Apóstolos cap6 Mateus.jpg", quality=92)
 print("ok")
