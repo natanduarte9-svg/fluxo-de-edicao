@@ -461,3 +461,8 @@ referências bíblicas na tela. Longo 16:9 com capítulos + Shorts de 1 personag
 - A chamada de inscrição é a **última cena**, depois do gancho do próximo capítulo. É um cartão de papel sem legenda: o texto já está na tela.
 - Cada elemento aparece **na palavra falada**: o botão em "inscreva", vira INSCRITO depois de "canal"; o like em "like"; o balão em "comentários".
 - O som é só um toque leve por elemento. A trilha fica calma por baixo.
+
+### Pergunta que a voz de IA leu como afirmação (17/12)
+- O CapCut às vezes lê uma pergunta com o tom caindo no fim. Para conferir, meça o tom (Praat): numa pergunta de sim/não em português, o tom **sobe na última sílaba forte**.
+- Para corrigir sem gerar a voz de novo, use `projetos/apostolos-capitulos/cap5-bartolomeu/pergunta.py` (Praat/PSOLA, mesma voz e mesma duração). Ajuste o trecho e os pontos de tom. Depois refaça só a voz, a mixagem e o encode.
+- **Ao montar cada vídeo, conferir toda frase com "?"** no roteiro.

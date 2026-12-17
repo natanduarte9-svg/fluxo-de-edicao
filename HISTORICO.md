@@ -371,3 +371,4 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - **Entregue:** vídeo longo, Short, as 2 capas (imagem 7 ampliada; texto no céu) e `PUBLICACAO cap5 Bartolomeu.md`.
 - **Espaço em disco:** apaguei os quadros do cap. 4 em `/home/user/apostolos4` (eram meus, temporários).
 - **Pendente:** o Natan publica os caps. 3, 4 e 5. Próximo: cap. 6 (Mateus), com roteiro e prompts quando ele pedir.
+- **17/12 — a pergunta não soava como pergunta:** o Natan avisou que "De Nazaré pode sair alguma coisa boa?" saiu como afirmação no CapCut. Medi o tom: ele caía para 60–90 Hz no "boa". Com o Praat (`praat-parselmouth`, PSOLA), em `cap5-bartolomeu/pergunta.py`, subi o tom: "coisa" vai a ~120 Hz e "BOa" a ~190 Hz. A voz e a duração ficaram iguais, então só refiz a voz, a mixagem e o `final.sh`. Resultado: 136,17 s, −13,8 LUFS, entregue.
