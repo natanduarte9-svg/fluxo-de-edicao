@@ -464,5 +464,6 @@ referências bíblicas na tela. Longo 16:9 com capítulos + Shorts de 1 personag
 
 ### Pergunta que a voz de IA leu como afirmação (17/12)
 - O CapCut às vezes lê uma pergunta com o tom caindo no fim. Para conferir, meça o tom (Praat): numa pergunta de sim/não em português, o tom **sobe na última sílaba forte**.
-- Para corrigir sem gerar a voz de novo, use `projetos/apostolos-capitulos/cap5-bartolomeu/pergunta.py` (Praat/PSOLA, mesma voz e mesma duração). Ajuste o trecho e os pontos de tom. Depois refaça só a voz, a mixagem e o encode.
+- ✗ Mudar o tom depois de gravado (Praat/PSOLA, `cap5-bartolomeu/pergunta.py`) **não ficou natural**: o Natan rejeitou a versão forte e a suave. O certo é **gerar só aquela frase de novo no CapCut** (2 ou 3 vezes, escolher a melhor) e trocar o pedaço.
+- No roteiro, escreva as perguntas com reticências antes da parte perguntada ("De Nazaré… pode sair alguma coisa boa?"). Isso ajuda a voz a entoar.
 - **Ao montar cada vídeo, conferir toda frase com "?"** no roteiro.
