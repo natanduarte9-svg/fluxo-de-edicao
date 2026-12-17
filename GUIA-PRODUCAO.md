@@ -456,3 +456,8 @@ Josefo…"); (5) conclusão que amarra a lição; (6) capítulos no YouTube (des
 referências bíblicas na tela. Longo 16:9 com capítulos + Shorts de 1 personagem cada (o Short chama para o longo).
 
 - ★ **Miniatura a partir de quadro de gameplay (13/12/2026):** nunca ampliar um recorte pequeno direto (fica borrado). Ampliar 4x com IA (`ferramentas/ampliar/`, Real-ESRGAN grátis) e usar recorte mais aberto; no Short vertical, foto no meio e título em cima sobre fundo desfocado. Tirar barras e ícones do jogo.
+
+### Cartão final "Inscreva-se" (17/12, capítulos dos apóstolos)
+- A chamada de inscrição é a **última cena**, depois do gancho do próximo capítulo. É um cartão de papel sem legenda: o texto já está na tela.
+- Cada elemento aparece **na palavra falada**: o botão em "inscreva", vira INSCRITO depois de "canal"; o like em "like"; o balão em "comentários".
+- O som é só um toque leve por elemento. A trilha fica calma por baixo.

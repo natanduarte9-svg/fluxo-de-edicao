@@ -358,3 +358,16 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - Tudo foi entregue com notificação no celular. O Natan publica os capítulos 3 e 4 por conta própria.
 - Próximo passo: capítulo 5 (Bartolomeu), quando ele pedir.
 - **16/12:** o Natan pediu uma chamada final na narração ("inscreva-se, like, comente qual a próxima história"). Ela entrou como bloco 5 no roteiro do capítulo 5 e virou **regra para todos os próximos capítulos** (está em `manifestos/fire-grace.md`). Aguardando a voz e as 8 imagens do Bartolomeu.
+
+### 17/12 — Capítulo 5 (Bartolomeu) entregue
+- **Material recebido:** 8 imagens do Gemini (Bartolomeu1–8, já na ordem, todas ótimas, Bartolomeu de túnica azul) e a narração do CapCut (`narraçãobartolomeu.mp4`, 120 s, 5 blocos).
+- **Voz:** cortada em 17 cenas só nos silêncios. Em dois pontos o CapCut emendou frases ("Nazaré. E Natanael" e "Armênia, ali"); usei os vales reais de −50 a −65 dB que existem ali (36,64/36,86 e 77,08/77,32). Transcrevi cada cena e todas bateram com o roteiro.
+- **Novidades no código:**
+  - cena 17 nova (tipo `inscreva`, regra do canal): "Gostou da história?", botão vermelho INSCREVA-SE que pula e vira INSCRITO, like que pula e balão "Qual a próxima história?";
+  - um "toque" leve no botão e no like; esse cartão fica sem legenda;
+  - forma `espada` para o gancho do cap. 6 (Mateus).
+- **Trilha:** a mesma orquestra do Tomé. Clímax em "Rabi, tu és o Filho de Deus!" (silêncio antes); outro silêncio antes de "deu a vida".
+- **Resultado:** 2:16 (136,17 s), −13,8 LUFS, nenhum quadro preto, folhas de contato do 16:9 e do 9:16 conferidas.
+- **Entregue:** vídeo longo, Short, as 2 capas (imagem 7 ampliada; texto no céu) e `PUBLICACAO cap5 Bartolomeu.md`.
+- **Espaço em disco:** apaguei os quadros do cap. 4 em `/home/user/apostolos4` (eram meus, temporários).
+- **Pendente:** o Natan publica os caps. 3, 4 e 5. Próximo: cap. 6 (Mateus), com roteiro e prompts quando ele pedir.
