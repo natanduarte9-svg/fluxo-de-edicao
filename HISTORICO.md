@@ -381,3 +381,8 @@ Diário do que foi feito, decidido e aprendido, para nada se perder entre uma se
 - **Novidade:** forma `latina` (cruz em pé) para o gancho do cap. 7 (Filipe); a espada abre o capítulo.
 - **Resultado:** 2:36 (156,03 s), −14,0 LUFS, nenhum quadro preto, folhas de contato do 16:9 e do 9:16 conferidas. Entregues o vídeo longo, o Short, as 2 capas (imagem 7 ampliada) e `PUBLICACAO cap6 Mateus.md`.
 - **Pendente:** o Natan publica os caps. 3 a 6. Próximo: cap. 7 (Filipe), com roteiro e prompts quando ele pedir.
+
+## 18/12/2026 — Capítulo 7 (Filipe): roteiro e prompts
+- Feitos `projetos/apostolos-capitulos/cap7-filipe/ROTEIRO-CAPCUT.md` (6 blocos ≤500 caracteres, bloco 6 = chamada fixa; perguntas com "…") e `PROMPTS-GEMINI.md` (8 imagens; Filipe de vermelho-vinho; anexar Jesus do Mateus e Natanael do Bartolomeu).
+- Gancho do cap. 8: Tiago, o Menor (lançado do templo, "segundo uma antiga tradição"). Forma nova para a pintura da cena 16: clava (a fazer no render).
+- Pendente: Natan gerar a voz no CapCut e as 8 imagens no Gemini e mandar pelo Drive.
