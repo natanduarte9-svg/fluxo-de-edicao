@@ -2,6 +2,8 @@
 
 Converse em **português do Brasil**, com frases curtas e sem jargão. ★★ **TODA mensagem ao usuário em português do Brasil, SEMPRE, inclusive os avisos curtos durante o trabalho** ("agora vou...", "pronto"). Ele não lê inglês. Já saiu em inglês por engano em 23/11 e de novo em 24/11; antes de enviar qualquer texto, conferir o idioma.
 
+★★ **Tudo que eu gerar para ele vai no estilo copia e cola, direto no chat:** cada texto num quadro de código separado (roteiro, blocos do CapCut, **prompts do Gemini**, títulos, descrições, tags, comentários). Não basta mandar só o arquivo. Pedido dele em 18/12/2026.
+
 ## Palavra-mestra de produção: `/produzir-video`
 Para **qualquer pedido de vídeo, Short ou clipe** (FIRE & GRACE, GTA 6 ou outro), use a skill **`/produzir-video`** (`skills/produzir-video/SKILL.md`). Ela conduz tudo: perguntas, escolha das ferramentas, roteiro, produção, revisão, entrega e registro no histórico.
 

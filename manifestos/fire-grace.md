@@ -269,3 +269,6 @@ Todo capítulo dos apóstolos (do 5 em diante) termina, **depois do gancho do pr
 > E conte aqui nos comentários: qual é a próxima história que você gostaria de ver?
 
 Na tela: botão "Inscreva-se" + like animado; a música fecha suave por baixo.
+
+## Entrega de textos (regra do Natan, 18/12/2026)
+Tudo que for para ele usar vai **no chat, em quadros de copia e cola**, um quadro por item: blocos do CapCut, cada prompt do Gemini, título, descrição, tags, hashtags, comentário fixado. O arquivo .md pode ir junto, mas nunca no lugar do quadro.
